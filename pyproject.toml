@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boardgame-sites-parsing"
+version = "0.1.0"
+description = "Stage 1 pipeline for collecting and analyzing board-game classes from Ukrainian storefronts."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "beautifulsoup4>=4.14.3",
+  "lxml>=6.0.2",
+  "matplotlib>=3.10.8",
+  "requests>=2.32.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.0.2"]
+
+[project.scripts]
+boardgames-stage1 = "boardgames_stage1.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["boardgames_stage1*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
