@@ -10,6 +10,18 @@ def ensure_parent(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
 
 
+def reset_jsonl(path: Path) -> None:
+    ensure_parent(path)
+    path.write_text('', encoding='utf-8')
+
+
+def append_jsonl(path: Path, rows: Iterable[dict]) -> None:
+    ensure_parent(path)
+    with path.open('a', encoding='utf-8') as handle:
+        for row in rows:
+            handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+
 def write_jsonl(path: Path, rows: Iterable[dict]) -> None:
     ensure_parent(path)
     with path.open('w', encoding='utf-8') as handle:
@@ -22,6 +34,13 @@ def read_jsonl(path: Path) -> list[dict]:
         return []
     with path.open('r', encoding='utf-8') as handle:
         return [json.loads(line) for line in handle if line.strip()]
+
+
+def sort_jsonl_in_place(path: Path, sort_key) -> list[dict]:
+    rows = read_jsonl(path)
+    rows.sort(key=sort_key)
+    write_jsonl(path, rows)
+    return rows
 
 
 def write_csv(path: Path, rows: Iterable[dict], fieldnames: list[str]) -> None:

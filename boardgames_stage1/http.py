@@ -24,7 +24,14 @@ class HtmlClient:
 
     def fetch(self, url: str) -> str:
         for attempt in range(1, MAX_RETRIES + 1):
-            response = self.session.get(url, timeout=REQUEST_TIMEOUT)
+            try:
+                response = self.session.get(url, timeout=REQUEST_TIMEOUT)
+            except requests.RequestException as exc:
+                if attempt == MAX_RETRIES:
+                    raise FetchError(f'Failed to fetch {url}: {exc}') from exc
+                LOGGER.warning('Retrying %s after network error: %s', url, exc)
+                time.sleep(REQUEST_DELAY_SECONDS * attempt)
+                continue
             if response.ok:
                 time.sleep(REQUEST_DELAY_SECONDS)
                 return response.text
@@ -45,12 +52,26 @@ class HtmlClient:
 class GamelandHtmlClient(HtmlClient):
     def fetch(self, url: str) -> str:
         for attempt in range(1, MAX_RETRIES + 1):
-            response = self.session.get(url, timeout=REQUEST_TIMEOUT)
+            try:
+                response = self.session.get(url, timeout=REQUEST_TIMEOUT)
+            except requests.RequestException as exc:
+                if attempt == MAX_RETRIES:
+                    raise FetchError(f'Failed to fetch {url}: {exc}') from exc
+                LOGGER.warning('Retrying %s after network error: %s', url, exc)
+                time.sleep(REQUEST_DELAY_SECONDS * attempt)
+                continue
             if 'defaultHash' in response.text:
                 match = re.search(r'defaultHash = "([^"]+)"', response.text)
                 if match:
                     self.session.cookies.set('challenge_passed', match.group(1), domain='gameland.com.ua', path='/')
-                    response = self.session.get(url, timeout=REQUEST_TIMEOUT)
+                    try:
+                        response = self.session.get(url, timeout=REQUEST_TIMEOUT)
+                    except requests.RequestException as exc:
+                        if attempt == MAX_RETRIES:
+                            raise FetchError(f'Failed to fetch {url}: {exc}') from exc
+                        LOGGER.warning('Retrying %s after challenge retry error: %s', url, exc)
+                        time.sleep(REQUEST_DELAY_SECONDS * attempt)
+                        continue
             if response.ok:
                 time.sleep(REQUEST_DELAY_SECONDS)
                 return response.text

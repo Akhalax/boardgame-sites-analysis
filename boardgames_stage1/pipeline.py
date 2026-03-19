@@ -20,11 +20,13 @@ from .config import (
     DEFAULT_TAXONOMY_PATH,
     DEFAULT_UNMAPPED_PATH,
 )
-from .io_utils import read_jsonl, write_csv, write_jsonl
+from .http import FetchError
+from .io_utils import append_jsonl, read_jsonl, reset_jsonl, sort_jsonl_in_place, write_csv, write_jsonl
 from .scrapers import SCRAPER_REGISTRY
 from .taxonomy import apply_mapping, extract_candidates, merge_mapping, seed_mapping_rows, write_mapping
 
 LOGGER = logging.getLogger(__name__)
+BATCH_SIZE = 10
 
 
 def selected_sites(site: str | None) -> list[str]:
@@ -33,9 +35,21 @@ def selected_sites(site: str | None) -> list[str]:
     return [site]
 
 
+def _flush_batch(path: Path, batch: list[dict], total_written: int, label: str) -> int:
+    if not batch:
+        return total_written
+    append_jsonl(path, batch)
+    total_written += len(batch)
+    LOGGER.info('%s: wrote %s records', label, total_written)
+    batch.clear()
+    return total_written
+
+
 def crawl_listings(site: str = 'all', output_path: Path = DEFAULT_LISTINGS_PATH) -> list[dict]:
+    reset_jsonl(output_path)
     seen = set()
-    rows = []
+    batch: list[dict] = []
+    total_written = 0
     for site_name in selected_sites(site):
         scraper = SCRAPER_REGISTRY[site_name]()
         for record in scraper.iter_listings():
@@ -43,26 +57,38 @@ def crawl_listings(site: str = 'all', output_path: Path = DEFAULT_LISTINGS_PATH)
             if key in seen:
                 continue
             seen.add(key)
-            rows.append(record.to_dict())
-    rows.sort(key=lambda row: (row['site'], row['game_name']))
-    write_jsonl(output_path, rows)
-    return rows
+            batch.append(record.to_dict())
+            if len(batch) >= BATCH_SIZE:
+                total_written = _flush_batch(output_path, batch, total_written, 'crawl-listings')
+    total_written = _flush_batch(output_path, batch, total_written, 'crawl-listings')
+    return sort_jsonl_in_place(output_path, lambda row: (row['site'], row['game_name']))
 
 
 def crawl_details(site: str = 'all', listings_path: Path = DEFAULT_LISTINGS_PATH, output_path: Path = DEFAULT_DETAILS_PATH) -> list[dict]:
+    reset_jsonl(output_path)
     listings = read_jsonl(listings_path)
-    rows = []
+    batch: list[dict] = []
+    total_written = 0
+    failed = 0
     for site_name in selected_sites(site):
         scraper = SCRAPER_REGISTRY[site_name]()
         for listing in listings:
             if listing['site'] != site_name or listing.get('exclusion_flag'):
                 continue
-            detail = scraper.fetch_detail(type('Listing', (), listing))
+            try:
+                detail = scraper.fetch_detail(type('Listing', (), listing))
+            except FetchError as exc:
+                failed += 1
+                LOGGER.error('Skipping %s %s: %s', listing['site'], listing['game_url'], exc)
+                continue
             detail.labels_class_candidates = extract_candidates(detail)
-            rows.append(detail.to_dict())
-    rows.sort(key=lambda row: (row['site'], row['game_name']))
-    write_jsonl(output_path, rows)
-    return rows
+            batch.append(detail.to_dict())
+            if len(batch) >= BATCH_SIZE:
+                total_written = _flush_batch(output_path, batch, total_written, 'crawl-details')
+    total_written = _flush_batch(output_path, batch, total_written, 'crawl-details')
+    if failed:
+        LOGGER.warning('crawl-details finished with %s skipped pages', failed)
+    return sort_jsonl_in_place(output_path, lambda row: (row['site'], row['game_name']))
 
 
 def build_taxonomy(details_path: Path = DEFAULT_DETAILS_PATH, mapping_path: Path = DEFAULT_MAPPING_PATH, taxonomy_path: Path = DEFAULT_TAXONOMY_PATH, unmapped_path: Path = DEFAULT_UNMAPPED_PATH) -> list[dict]:
