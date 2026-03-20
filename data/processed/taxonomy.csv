@@ -1,129 +1,38 @@
 site,raw_label,normalized_class_uk,mapping_status
-desktopgames,"""таймлайн"" про Україну","""таймлайн"" про Україну",seeded_auto
+desktopgames,"""таймлайн"" про україну","""таймлайн"" про україну",seeded_auto
 desktopgames,7 чудес,7 чудес,seeded_auto
-desktopgames,Age of Sigmar,Age of Sigmar,seeded_auto
-desktopgames,Animal Adventures,Animal Adventures,seeded_auto
-desktopgames,Dungeons & Dragons,Dungeons & Dragons,seeded_auto
-desktopgames,Mafia,Mafia,seeded_auto
-desktopgames,Roll-and-Write,Roll-and-Write,seeded_auto
-desktopgames,Star Wars,Star Wars,seeded_auto
-desktopgames,UNO,UNO,seeded_auto
-desktopgames,Unmatched,Unmatched,seeded_auto
-desktopgames,Warhammer 40 000,Warhammer 40 000,seeded_auto
-desktopgames,Warhammer Age of Sigmar,Warhammer Age of Sigmar,seeded_auto
+desktopgames,age of sigmar,age of sigmar,seeded_auto
+desktopgames,animal adventures,animal adventures,seeded_auto
 desktopgames,d&d,d&d,seeded_auto
 desktopgames,dungeons & dragons,dungeons & dragons,seeded_auto
 desktopgames,hand management,hand management,seeded_auto
+desktopgames,mafia,mafia,seeded_auto
 desktopgames,roll-and-write,roll-and-write,seeded_auto
+desktopgames,star wars,star wars,seeded_auto
 desktopgames,take that,take that,seeded_auto
 desktopgames,tower defensе,tower defensе,seeded_auto
-desktopgames,Євро,Євро,seeded_auto
-desktopgames,Абстрактні,Абстрактні,seeded_auto
-desktopgames,Амерітреш,Амерітреш,seeded_auto
-desktopgames,Античність,Античність,seeded_auto
-desktopgames,Близький схід та Азія,Близький схід та Азія,seeded_auto
-desktopgames,Вампіри,Вампіри,seeded_auto
-desktopgames,Варгейми,Варгейми,seeded_auto
-desktopgames,Весела гра для великої компанiї,Весела гра для великої компанiї,seeded_auto
-desktopgames,Весела гра для хорошої компанії,Весела гра для хорошої компанії,seeded_auto
-desktopgames,Вестерн,Вестерн,seeded_auto
-desktopgames,Виживання,Виживання,seeded_auto
-desktopgames,Володар Перснів,Володар Перснів,seeded_auto
-desktopgames,Володар перснів,Володар перснів,seeded_auto
-desktopgames,Війна,Війна,seeded_auto
-desktopgames,Герої мультиків та книг,Герої мультиків та книг,seeded_auto
-desktopgames,Головоломка,Головоломка,seeded_auto
-desktopgames,Горор,Горор,seeded_auto
-desktopgames,Гра престолів,Гра престолів,seeded_auto
-desktopgames,Детективи,Детективи,seeded_auto
-desktopgames,Доповнення до настільної гри Game of Thrones 2nd Ed .,Доповнення до настільної гри Game of Thrones 2nd Ed .,seeded_auto
-desktopgames,Доісторичні часи,Доісторичні часи,seeded_auto
-desktopgames,Дракула,Дракула,seeded_auto
-desktopgames,Драфт,Драфт,seeded_auto
-desktopgames,Дюна,Дюна,seeded_auto
-desktopgames,Економічна стратегія,Економічна стратегія,seeded_auto
-desktopgames,Економічні,Економічні,seeded_auto
-desktopgames,ЖКГ,ЖКГ,seeded_auto
-desktopgames,ЖКГ(Жива карткова гра),ЖКГ(Жива карткова гра),seeded_auto
-desktopgames,Жахи,Жахи,seeded_auto
-desktopgames,Жахи Лавкрафта,Жахи Лавкрафта,seeded_auto
-desktopgames,Жива класика,Жива класика,seeded_auto
-desktopgames,Залізниця,Залізниця,seeded_auto
-desktopgames,Зомбі,Зомбі,seeded_auto
-desktopgames,Зоряні Війни,Зоряні Війни,seeded_auto
-desktopgames,Зоряні війни,Зоряні війни,seeded_auto
-desktopgames,Зі зрадником,Зі зрадником,seeded_auto
-desktopgames,Казки,Казки,seeded_auto
-desktopgames,Карткова гра Видавець: Hobby World,Карткова гра Видавець: Hobby World,seeded_auto
-desktopgames,Карткова кооперативна гра,Карткова кооперативна гра,seeded_auto
-desktopgames,Класична гра Мафія,Класична гра Мафія,seeded_auto
-desktopgames,Класична гра Мафія у новому виконанні,Класична гра Мафія у новому виконанні,seeded_auto
-desktopgames,Кожен сам за себе,Кожен сам за себе,seeded_auto
-desktopgames,Командний,Командний,seeded_auto
-desktopgames,Контроль території,Контроль території,seeded_auto
-desktopgames,Кооперативна,Кооперативна,seeded_auto
-desktopgames,Космос,Космос,seeded_auto
-desktopgames,Кубики,Кубики,seeded_auto
-desktopgames,Кіберпанк,Кіберпанк,seeded_auto
-desktopgames,Лавкрафт,Лавкрафт,seeded_auto
-desktopgames,Легенди Видавець: Третя планета (Україна),Легенди Видавець: Третя планета (Україна),seeded_auto
-desktopgames,Логічна,Логічна,seeded_auto
-desktopgames,Манчкін,Манчкін,seeded_auto
-desktopgames,Мафія,Мафія,seeded_auto
-desktopgames,Мозколом чи гірчичник на голову,Мозколом чи гірчичник на голову,seeded_auto
-desktopgames,Монополія,Монополія,seeded_auto
-desktopgames,Монополія в дорогу,Монополія в дорогу,seeded_auto
-desktopgames,Море,Море,seeded_auto
-desktopgames,Морський бій в дорогу,Морський бій в дорогу,seeded_auto
-desktopgames,Мосігра,Мосігра,seeded_auto
-desktopgames,Міплплейсмент,Міплплейсмент,seeded_auto
-desktopgames,НРІ,НРІ,seeded_auto
-desktopgames,На кубиках,На кубиках,seeded_auto
-desktopgames,На спритність та увагу,На спритність та увагу,seeded_auto
-desktopgames,Напівкооперативний (команда проти гравця),Напівкооперативний (команда проти гравця),seeded_auto
-desktopgames,Новий Світ,Новий Світ,seeded_auto
-desktopgames,Облаштування територій,Облаштування територій,seeded_auto
-desktopgames,Пандемія,Пандемія,seeded_auto
-desktopgames,Перегони,Перегони,seeded_auto
-desktopgames,Прибульці,Прибульці,seeded_auto
-desktopgames,Привиди,Привиди,seeded_auto
-desktopgames,Пірати,Пірати,seeded_auto
-desktopgames,Розвиток цивілізації,Розвиток цивілізації,seeded_auto
-desktopgames,Розташування робітників (Meeple placement),Розташування робітників (Meeple placement),seeded_auto
-desktopgames,Саботер (Saboteur),Саботер (Saboteur),seeded_auto
-desktopgames,Самураї та ніндзя,Самураї та ніндзя,seeded_auto
-desktopgames,Середньовіччя,Середньовіччя,seeded_auto
-desktopgames,Стиль Жизни,Стиль Жизни,seeded_auto
-desktopgames,Стратегічна,Стратегічна,seeded_auto
-desktopgames,Стратегічна війна на просторах земель Вестеросу,Стратегічна війна на просторах земель Вестеросу,seeded_auto
-desktopgames,Стратегічні,Стратегічні,seeded_auto
-desktopgames,Супергерої,Супергерої,seeded_auto
-desktopgames,Сімейна гра,Сімейна гра,seeded_auto
-desktopgames,Тварини,Тварини,seeded_auto
-desktopgames,Торги і ще раз торги для двох,Торги і ще раз торги для двох,seeded_auto
-desktopgames,Фантастика,Фантастика,seeded_auto
-desktopgames,Фентезі,Фентезі,seeded_auto
-desktopgames,Ферма та сільське господарство,Ферма та сільське господарство,seeded_auto
-desktopgames,Цікава гра для двох гравців,Цікава гра для двох гравців,seeded_auto
-desktopgames,Шпигуни та розвідники,Шпигуни та розвідники,seeded_auto
-desktopgames,Японія,Японія,seeded_auto
+desktopgames,unmatched,unmatched,seeded_auto
+desktopgames,uno,uno,seeded_auto
+desktopgames,warhammer 40 000,warhammer 40 000,seeded_auto
+desktopgames,warhammer age of sigmar,warhammer age of sigmar,seeded_auto
 desktopgames,абстрактна дуельна стратегія,абстрактна дуельна стратегія,seeded_auto
 desktopgames,абстрактна стратегія,абстрактна стратегія,seeded_auto
 desktopgames,абстрактна сімейна стратегія,абстрактна сімейна стратегія,seeded_auto
 desktopgames,абстрактная,абстрактная,seeded_auto
+desktopgames,абстрактні,абстрактні,seeded_auto
 desktopgames,авіа-симулятор,авіа-симулятор,seeded_auto
 desktopgames,авіація,авіація,seeded_auto
 desktopgames,агресивна економічна стратегія,агресивна економічна стратегія,seeded_auto
 desktopgames,азарт,азарт,seeded_auto
-desktopgames,аксесуар для гри «Тераформування Марса: Експедиція Арес»,аксесуар для гри «Тераформування Марса: Експедиція Арес»,seeded_auto
-desktopgames,аксесуар для гри в Warhammer Age of Sigmar,аксесуар для гри в Warhammer Age of Sigmar,seeded_auto
-desktopgames,аксесуар для настільної гри «La Granja: Deluxe Master Set»,аксесуар для настільної гри «La Granja: Deluxe Master Set»,seeded_auto
-desktopgames,аксесуар для настільної гри Нескінченна Зима: Палеоамериканці,аксесуар для настільної гри Нескінченна Зима: Палеоамериканці,seeded_auto
-desktopgames,аксесуар для настільної гри Темна Гавань: Щелепи Лева,аксесуар для настільної гри Темна Гавань: Щелепи Лева,seeded_auto
-desktopgames,аксесуар для рольової гри «Vaesen. Таємничі істоти півночі»,аксесуар для рольової гри «Vaesen. Таємничі істоти півночі»,seeded_auto
-desktopgames,аксесуар до гри ЗСУ: Armed forces of Ukraine,аксесуар до гри ЗСУ: Armed forces of Ukraine,seeded_auto
-desktopgames,аксесуар до настільної гри « Фростпанк »,аксесуар до настільної гри « Фростпанк »,seeded_auto
-desktopgames,аксесуар до настільної гри «Звір»,аксесуар до настільної гри «Звір»,seeded_auto
+desktopgames,аксесуар для гри «тераформування марса: експедиція арес»,аксесуар для гри «тераформування марса: експедиція арес»,seeded_auto
+desktopgames,аксесуар для гри в warhammer age of sigmar,аксесуар для гри в warhammer age of sigmar,seeded_auto
+desktopgames,аксесуар для настільної гри «la granja: deluxe master set»,аксесуар для настільної гри «la granja: deluxe master set»,seeded_auto
+desktopgames,аксесуар для настільної гри нескінченна зима: палеоамериканці,аксесуар для настільної гри нескінченна зима: палеоамериканці,seeded_auto
+desktopgames,аксесуар для настільної гри темна гавань: щелепи лева,аксесуар для настільної гри темна гавань: щелепи лева,seeded_auto
+desktopgames,аксесуар для рольової гри «vaesen. таємничі істоти півночі»,аксесуар для рольової гри «vaesen. таємничі істоти півночі»,seeded_auto
+desktopgames,аксесуар до гри зсу: armed forces of ukraine,аксесуар до гри зсу: armed forces of ukraine,seeded_auto
+desktopgames,аксесуар до настільної гри « фростпанк »,аксесуар до настільної гри « фростпанк »,seeded_auto
+desktopgames,аксесуар до настільної гри «звір»,аксесуар до настільної гри «звір»,seeded_auto
 desktopgames,активна,активна,seeded_auto
 desktopgames,алко,алко,seeded_auto
 desktopgames,алкогольна,алкогольна,seeded_auto
@@ -132,6 +41,7 @@ desktopgames,алкогольна тематика,алкогольна тема
 desktopgames,алхімія,алхімія,seeded_auto
 desktopgames,америтреш,америтреш,seeded_auto
 desktopgames,америтреш з мініатюрами,америтреш з мініатюрами,seeded_auto
+desktopgames,амерітреш,амерітреш,seeded_auto
 desktopgames,англійська мова,англійська мова,seeded_auto
 desktopgames,античність,античність,seeded_auto
 desktopgames,арифметика,арифметика,seeded_auto
@@ -142,24 +52,28 @@ desktopgames,багато кубиків,багато кубиків,seeded_auto
 desktopgames,барвиста,барвиста,seeded_auto
 desktopgames,битви,битви,seeded_auto
 desktopgames,блеф,блеф,seeded_auto
-desktopgames,близький схід та Азія,близький схід та Азія,seeded_auto
+desktopgames,близький схід та азія,близький схід та азія,seeded_auto
 desktopgames,бої,бої,seeded_auto
 desktopgames,будівництво,будівництво,seeded_auto
 desktopgames,будівництво маєтків,будівництво маєтків,seeded_auto
 desktopgames,будівництво територій,будівництво територій,seeded_auto
 desktopgames,бізнес,бізнес,seeded_auto
 desktopgames,в режимі реального часу,в режимі реального часу,seeded_auto
+desktopgames,вампіри,вампіри,seeded_auto
 desktopgames,варгейм,варгейм,seeded_auto
 desktopgames,варгейм з мініатюрами,варгейм з мініатюрами,seeded_auto
+desktopgames,варгейми,варгейми,seeded_auto
 desktopgames,вбивство,вбивство,seeded_auto
 desktopgames,вгадай слово,вгадай слово,seeded_auto
 desktopgames,вдача,вдача,seeded_auto
 desktopgames,весела,весела,seeded_auto
+desktopgames,весела гра для великої компанiї,весела гра для великої компанiї,seeded_auto
 desktopgames,весела гра для великої компанії,весела гра для великої компанії,seeded_auto
 desktopgames,весела гра для вечірок,весела гра для вечірок,seeded_auto
 desktopgames,весела гра для всієї сім'ї,весела гра для всієї сім'ї,seeded_auto
 desktopgames,весела гра для дітей,весела гра для дітей,seeded_auto
 desktopgames,весела гра для компанії,весела гра для компанії,seeded_auto
+desktopgames,весела гра для хорошої компанії,весела гра для хорошої компанії,seeded_auto
 desktopgames,весела гра на пам'ять і уважність,весела гра на пам'ять і уважність,seeded_auto
 desktopgames,весела дитяча гра,весела дитяча гра,seeded_auto
 desktopgames,весела дитяча гра на спритність,весела дитяча гра на спритність,seeded_auto
@@ -170,6 +84,7 @@ desktopgames,весела та швидка,весела та швидка,seede
 desktopgames,весела тактильна гра для вечірки,весела тактильна гра для вечірки,seeded_auto
 desktopgames,веселая,веселая,seeded_auto
 desktopgames,веселої компанії,веселої компанії,seeded_auto
+desktopgames,вестерн,вестерн,seeded_auto
 desktopgames,вибування,вибування,seeded_auto
 desktopgames,вибір дій,вибір дій,seeded_auto
 desktopgames,виживання,виживання,seeded_auto
@@ -177,6 +92,7 @@ desktopgames,викладання тайлів,викладання тайлів
 desktopgames,викладення тайлів,викладення тайлів,seeded_auto
 desktopgames,виконання квестів,виконання квестів,seeded_auto
 desktopgames,виробництво,виробництво,seeded_auto
+desktopgames,володар перснів,володар перснів,seeded_auto
 desktopgames,воєнна,воєнна,seeded_auto
 desktopgames,воєнна стратегія,воєнна стратегія,seeded_auto
 desktopgames,відгадуємо персонажа,відгадуємо персонажа,seeded_auto
@@ -191,19 +107,21 @@ desktopgames,вікінги,вікінги,seeded_auto
 desktopgames,гарна,гарна,seeded_auto
 desktopgames,географія,географія,seeded_auto
 desktopgames,геометрія,геометрія,seeded_auto
+desktopgames,герої мультиків та книг,герої мультиків та книг,seeded_auto
 desktopgames,головломка,головломка,seeded_auto
 desktopgames,головоломка,головоломка,seeded_auto
 desktopgames,голосування,голосування,seeded_auto
 desktopgames,гонка,гонка,seeded_auto
+desktopgames,горор,горор,seeded_auto
 desktopgames,горрор,горрор,seeded_auto
-desktopgames,гра в дорогу Видавець: Стиль Жизни,гра в дорогу Видавець: Стиль Жизни,seeded_auto
+desktopgames,гра в дорогу видавець: стиль жизни,гра в дорогу видавець: стиль жизни,seeded_auto
 desktopgames,гра в слова для веселої компанії,гра в слова для веселої компанії,seeded_auto
 desktopgames,гра для дорослих пар,гра для дорослих пар,seeded_auto
 desktopgames,гра для дорослої компанії,гра для дорослої компанії,seeded_auto
 desktopgames,гра для дітей,гра для дітей,seeded_auto
-desktopgames,гра для дітей Видавець: Piatnik (Австрія),гра для дітей Видавець: Piatnik (Австрія),seeded_auto
+desktopgames,гра для дітей видавець: piatnik (австрія),гра для дітей видавець: piatnik (австрія),seeded_auto
 desktopgames,гра для компанії,гра для компанії,seeded_auto
-desktopgames,гра для компанії Видавець: Hobby World,гра для компанії Видавець: Hobby World,seeded_auto
+desktopgames,гра для компанії видавець: hobby world,гра для компанії видавець: hobby world,seeded_auto
 desktopgames,гра з картами на спритність та кмітливість,гра з картами на спритність та кмітливість,seeded_auto
 desktopgames,гра з кубиками,гра з кубиками,seeded_auto
 desktopgames,гра зі словами для веселої компанії,гра зі словами для веселої компанії,seeded_auto
@@ -211,6 +129,7 @@ desktopgames,гра на дедукцію в сетінгу фентезі за 
 desktopgames,гра на координацію для веселої компанії,гра на координацію для веселої компанії,seeded_auto
 desktopgames,гра на пам’ять і дедукцію за мотивами книжної та кінофраншизи,гра на пам’ять і дедукцію за мотивами книжної та кінофраншизи,seeded_auto
 desktopgames,гра на спритність,гра на спритність,seeded_auto
+desktopgames,гра престолів,гра престолів,seeded_auto
 desktopgames,гра про піратів,гра про піратів,seeded_auto
 desktopgames,гра-головоломка,гра-головоломка,seeded_auto
 desktopgames,гра-засновник жанру roll-and-write,гра-засновник жанру roll-and-write,seeded_auto
@@ -223,183 +142,186 @@ desktopgames,дедуктивна,дедуктивна,seeded_auto
 desktopgames,дедукція,дедукція,seeded_auto
 desktopgames,декбілдинг,декбілдинг,seeded_auto
 desktopgames,декбілдінг,декбілдінг,seeded_auto
-desktopgames,делюкс-розширення до настільної гри «Край Андромеди»,делюкс-розширення до настільної гри «Край Андромеди»,seeded_auto
+desktopgames,делюкс-розширення до настільної гри «край андромеди»,делюкс-розширення до настільної гри «край андромеди»,seeded_auto
 desktopgames,дерев'яні фігурки,дерев'яні фігурки,seeded_auto
 desktopgames,детектив,детектив,seeded_auto
+desktopgames,детективи,детективи,seeded_auto
 desktopgames,детективи та розслідування,детективи та розслідування,seeded_auto
 desktopgames,детективи і розслідування,детективи і розслідування,seeded_auto
 desktopgames,детективна,детективна,seeded_auto
-desktopgames,детективна командна гра для вечірок Видавництво: Hobby World,детективна командна гра для вечірок Видавництво: Hobby World,seeded_auto
+desktopgames,детективна командна гра для вечірок видавництво: hobby world,детективна командна гра для вечірок видавництво: hobby world,seeded_auto
 desktopgames,дикій захід,дикій захід,seeded_auto
 desktopgames,дилеми,дилеми,seeded_auto
 desktopgames,дипломатія,дипломатія,seeded_auto
 desktopgames,дитяча,дитяча,seeded_auto
 desktopgames,дитяча гра,дитяча гра,seeded_auto
 desktopgames,дитяча економічна стратегія,дитяча економічна стратегія,seeded_auto
-desktopgames,дитяча карткова гра для компанії Видавництво: Hobby World,дитяча карткова гра для компанії Видавництво: Hobby World,seeded_auto
+desktopgames,дитяча карткова гра для компанії видавництво: hobby world,дитяча карткова гра для компанії видавництво: hobby world,seeded_auto
 desktopgames,дитяча карткова стратегія,дитяча карткова стратегія,seeded_auto
 desktopgames,дитяча логічна гра,дитяча логічна гра,seeded_auto
 desktopgames,дитяча на спритність,дитяча на спритність,seeded_auto
 desktopgames,дитяча розвиваюча,дитяча розвиваюча,seeded_auto
 desktopgames,довкілля,довкілля,seeded_auto
-desktopgames,додатковий набір карт для гри «Я твоя розумій 2»,додатковий набір карт для гри «Я твоя розумій 2»,seeded_auto
+desktopgames,додатковий набір карт для гри «я твоя розумій 2»,додатковий набір карт для гри «я твоя розумій 2»,seeded_auto
 desktopgames,доміно,доміно,seeded_auto
 desktopgames,доповнення,доповнення,seeded_auto
-desktopgames,доповнення для 7 Чудес (2 видання),доповнення для 7 Чудес (2 видання),seeded_auto
-desktopgames,доповнення для Exploding Kittens,доповнення для Exploding Kittens,seeded_auto
-desktopgames,доповнення для Unmatched: Battle of Legends,доповнення для Unmatched: Battle of Legends,seeded_auto
-desktopgames,доповнення для Жах Аркгема: Карткова гра,доповнення для Жах Аркгема: Карткова гра,seeded_auto
-desktopgames,доповнення для гри 7 Чудес (2 видання),доповнення для гри 7 Чудес (2 видання),seeded_auto
-desktopgames,доповнення для гри Carcassone org. (Каркассон),доповнення для гри Carcassone org. (Каркассон),seeded_auto
-desktopgames,доповнення для гри King of Tokyo,доповнення для гри King of Tokyo,seeded_auto
-desktopgames,доповнення для гри Talisman,доповнення для гри Talisman,seeded_auto
-desktopgames,доповнення для гри Tiny Towns,доповнення для гри Tiny Towns,seeded_auto
-desktopgames,доповнення для гри Warhammer 40000,доповнення для гри Warhammer 40000,seeded_auto
-desktopgames,доповнення для гри Warhammer Underworlds: Nightvault,доповнення для гри Warhammer Underworlds: Nightvault,seeded_auto
-desktopgames,доповнення для гри Warhammer Underworlds: Shadespire,доповнення для гри Warhammer Underworlds: Shadespire,seeded_auto
-desktopgames,доповнення для гри «Володар Токіо»,доповнення для гри «Володар Токіо»,seeded_auto
-desktopgames,доповнення для гри «Зомбі в будинку: Зараження»,доповнення для гри «Зомбі в будинку: Зараження»,seeded_auto
-desktopgames,доповнення для гри «Сутінкова Боротьба»,доповнення для гри «Сутінкова Боротьба»,seeded_auto
-desktopgames,доповнення для гри Нескінченна Зима,доповнення для гри Нескінченна Зима,seeded_auto
-desktopgames,доповнення для гри Палео,доповнення для гри Палео,seeded_auto
-desktopgames,доповнення для настільної гри Rurik: Боротьба за Київ,доповнення для настільної гри Rurik: Боротьба за Київ,seeded_auto
-desktopgames,доповнення для настільної гри Манчкін (Munchkin),доповнення для настільної гри Манчкін (Munchkin),seeded_auto
-desktopgames,доповнення до MLEM. Космічне агентство,доповнення до MLEM. Космічне агентство,seeded_auto
-desktopgames,доповнення до «Війна Персня. Королі Середзем’я»,доповнення до «Війна Персня. Королі Середзем’я»,seeded_auto
-desktopgames,доповнення до «Дві вежі. Карткова гра»,доповнення до «Дві вежі. Карткова гра»,seeded_auto
-desktopgames,доповнення до «Звір. Розтрощені острови»,доповнення до «Звір. Розтрощені острови»,seeded_auto
-desktopgames,доповнення до Війни Світів,доповнення до Війни Світів,seeded_auto
-desktopgames,доповнення до Цолькін: Календар Майя,доповнення до Цолькін: Календар Майя,seeded_auto
-desktopgames,доповнення до базової гри « Unearth »,доповнення до базової гри « Unearth »,seeded_auto
-desktopgames,доповнення до гри Carcassonne (Каркассон),доповнення до гри Carcassonne (Каркассон),seeded_auto
-desktopgames,доповнення до гри Dixit або Dixit Odyssey,доповнення до гри Dixit або Dixit Odyssey,seeded_auto
-desktopgames,доповнення до гри Dungeon Petz,доповнення до гри Dungeon Petz,seeded_auto
-desktopgames,доповнення до гри Imhotep,доповнення до гри Imhotep,seeded_auto
-desktopgames,доповнення до гри Pandemic,доповнення до гри Pandemic,seeded_auto
-desktopgames,доповнення до гри Seasons (Сезони),доповнення до гри Seasons (Сезони),seeded_auto
-desktopgames,доповнення до гри Small World,доповнення до гри Small World,seeded_auto
-desktopgames,доповнення до гри Small World или Small World: Underground,доповнення до гри Small World или Small World: Underground,seeded_auto
-desktopgames,доповнення до гри Sword & Sorcery: Immortal Souls,доповнення до гри Sword & Sorcery: Immortal Souls,seeded_auto
-desktopgames,доповнення до гри Talisman,доповнення до гри Talisman,seeded_auto
-desktopgames,доповнення до гри Talisman (Талісман),доповнення до гри Talisman (Талісман),seeded_auto
-desktopgames,доповнення до гри Ticket to Ride (Квиток на Потяг),доповнення до гри Ticket to Ride (Квиток на Потяг),seeded_auto
-desktopgames,доповнення до гри Ticket to Ride: Europe (Квиток на Потяг: Європа),доповнення до гри Ticket to Ride: Europe (Квиток на Потяг: Європа),seeded_auto
-desktopgames,доповнення до гри Warhammer 40000,доповнення до гри Warhammer 40000,seeded_auto
-desktopgames,доповнення до гри Warhammer Underworlds: Nightvault,доповнення до гри Warhammer Underworlds: Nightvault,seeded_auto
-desktopgames,доповнення до гри Warhammer Underworlds: Shadespire,доповнення до гри Warhammer Underworlds: Shadespire,seeded_auto
-desktopgames,доповнення до гри Zombicide: Green Horde,доповнення до гри Zombicide: Green Horde,seeded_auto
-desktopgames,доповнення до гри « Тераформування Марса»,доповнення до гри « Тераформування Марса»,seeded_auto
-desktopgames,доповнення до гри «Bullet: Головоломний шутер»,доповнення до гри «Bullet: Головоломний шутер»,seeded_auto
-desktopgames,доповнення до гри «Dune»,доповнення до гри «Dune»,seeded_auto
-desktopgames,доповнення до гри «Evergreen. Зелена планета»,доповнення до гри «Evergreen. Зелена планета»,seeded_auto
-desktopgames,доповнення до гри «Roll Player»,доповнення до гри «Roll Player»,seeded_auto
-desktopgames,доповнення до гри «Root»,доповнення до гри «Root»,seeded_auto
-desktopgames,доповнення до гри «SETI: Пошуки позаземного розуму»,доповнення до гри «SETI: Пошуки позаземного розуму»,seeded_auto
-desktopgames,доповнення до гри «Війна Персня»,доповнення до гри «Війна Персня»,seeded_auto
-desktopgames,доповнення до гри «Загублені руїни Арнаку»,доповнення до гри «Загублені руїни Арнаку»,seeded_auto
-desktopgames,доповнення до гри «Клинок і Чаклунство: Безсмертні Душі»,доповнення до гри «Клинок і Чаклунство: Безсмертні Душі»,seeded_auto
-desktopgames,доповнення до гри «Кольт Експрес»,доповнення до гри «Кольт Експрес»,seeded_auto
-desktopgames,доповнення до гри «Коса»,доповнення до гри «Коса»,seeded_auto
-desktopgames,доповнення до гри «Крила»,доповнення до гри «Крила»,seeded_auto
-desktopgames,доповнення до гри «Морок Пітьми. Пеклопроходці»,доповнення до гри «Морок Пітьми. Пеклопроходці»,seeded_auto
-desktopgames,доповнення до гри «Немезида. Відплата»,доповнення до гри «Немезида. Відплата»,seeded_auto
-desktopgames,доповнення до гри «Новий ковчег»,доповнення до гри «Новий ковчег»,seeded_auto
-desktopgames,доповнення до гри «Пандемія»,доповнення до гри «Пандемія»,seeded_auto
-desktopgames,доповнення до гри «Підводні міста»,доповнення до гри «Підводні міста»,seeded_auto
-desktopgames,доповнення до гри «Шлях Героя»,доповнення до гри «Шлях Героя»,seeded_auto
-desktopgames,доповнення до гри Діксіт (Dixit),доповнення до гри Діксіт (Dixit),seeded_auto
-desktopgames,доповнення до гри Клинок і Чаклунство: Безсмертні Душі,доповнення до гри Клинок і Чаклунство: Безсмертні Душі,seeded_auto
-desktopgames,доповнення до гри Тераформування Марса,доповнення до гри Тераформування Марса,seeded_auto
-desktopgames,доповнення до гри Шкідник,доповнення до гри Шкідник,seeded_auto
+desktopgames,доповнення для 7 чудес (2 видання),доповнення для 7 чудес (2 видання),seeded_auto
+desktopgames,доповнення для exploding kittens,доповнення для exploding kittens,seeded_auto
+desktopgames,доповнення для unmatched: battle of legends,доповнення для unmatched: battle of legends,seeded_auto
+desktopgames,доповнення для гри 7 чудес (2 видання),доповнення для гри 7 чудес (2 видання),seeded_auto
+desktopgames,доповнення для гри carcassone org. (каркассон),доповнення для гри carcassone org. (каркассон),seeded_auto
+desktopgames,доповнення для гри king of tokyo,доповнення для гри king of tokyo,seeded_auto
+desktopgames,доповнення для гри talisman,доповнення для гри talisman,seeded_auto
+desktopgames,доповнення для гри tiny towns,доповнення для гри tiny towns,seeded_auto
+desktopgames,доповнення для гри warhammer 40000,доповнення для гри warhammer 40000,seeded_auto
+desktopgames,доповнення для гри warhammer underworlds: nightvault,доповнення для гри warhammer underworlds: nightvault,seeded_auto
+desktopgames,доповнення для гри warhammer underworlds: shadespire,доповнення для гри warhammer underworlds: shadespire,seeded_auto
+desktopgames,доповнення для гри «володар токіо»,доповнення для гри «володар токіо»,seeded_auto
+desktopgames,доповнення для гри «зомбі в будинку: зараження»,доповнення для гри «зомбі в будинку: зараження»,seeded_auto
+desktopgames,доповнення для гри «сутінкова боротьба»,доповнення для гри «сутінкова боротьба»,seeded_auto
+desktopgames,доповнення для гри нескінченна зима,доповнення для гри нескінченна зима,seeded_auto
+desktopgames,доповнення для гри палео,доповнення для гри палео,seeded_auto
+desktopgames,доповнення для жах аркгема: карткова гра,доповнення для жах аркгема: карткова гра,seeded_auto
+desktopgames,доповнення для настільної гри rurik: боротьба за київ,доповнення для настільної гри rurik: боротьба за київ,seeded_auto
+desktopgames,доповнення для настільної гри манчкін (munchkin),доповнення для настільної гри манчкін (munchkin),seeded_auto
+desktopgames,доповнення до mlem. космічне агентство,доповнення до mlem. космічне агентство,seeded_auto
+desktopgames,доповнення до «війна персня. королі середзем’я»,доповнення до «війна персня. королі середзем’я»,seeded_auto
+desktopgames,доповнення до «дві вежі. карткова гра»,доповнення до «дві вежі. карткова гра»,seeded_auto
+desktopgames,доповнення до «звір. розтрощені острови»,доповнення до «звір. розтрощені острови»,seeded_auto
+desktopgames,доповнення до базової гри « unearth »,доповнення до базової гри « unearth »,seeded_auto
+desktopgames,доповнення до війни світів,доповнення до війни світів,seeded_auto
+desktopgames,доповнення до гри carcassonne (каркассон),доповнення до гри carcassonne (каркассон),seeded_auto
+desktopgames,доповнення до гри dixit або dixit odyssey,доповнення до гри dixit або dixit odyssey,seeded_auto
+desktopgames,доповнення до гри dungeon petz,доповнення до гри dungeon petz,seeded_auto
+desktopgames,доповнення до гри imhotep,доповнення до гри imhotep,seeded_auto
+desktopgames,доповнення до гри pandemic,доповнення до гри pandemic,seeded_auto
+desktopgames,доповнення до гри seasons (сезони),доповнення до гри seasons (сезони),seeded_auto
+desktopgames,доповнення до гри small world,доповнення до гри small world,seeded_auto
+desktopgames,доповнення до гри small world или small world: underground,доповнення до гри small world или small world: underground,seeded_auto
+desktopgames,доповнення до гри sword & sorcery: immortal souls,доповнення до гри sword & sorcery: immortal souls,seeded_auto
+desktopgames,доповнення до гри talisman,доповнення до гри talisman,seeded_auto
+desktopgames,доповнення до гри talisman (талісман),доповнення до гри talisman (талісман),seeded_auto
+desktopgames,доповнення до гри ticket to ride (квиток на потяг),доповнення до гри ticket to ride (квиток на потяг),seeded_auto
+desktopgames,доповнення до гри ticket to ride: europe (квиток на потяг: європа),доповнення до гри ticket to ride: europe (квиток на потяг: європа),seeded_auto
+desktopgames,доповнення до гри warhammer 40000,доповнення до гри warhammer 40000,seeded_auto
+desktopgames,доповнення до гри warhammer underworlds: nightvault,доповнення до гри warhammer underworlds: nightvault,seeded_auto
+desktopgames,доповнення до гри warhammer underworlds: shadespire,доповнення до гри warhammer underworlds: shadespire,seeded_auto
+desktopgames,доповнення до гри zombicide: green horde,доповнення до гри zombicide: green horde,seeded_auto
+desktopgames,доповнення до гри « тераформування марса»,доповнення до гри « тераформування марса»,seeded_auto
+desktopgames,доповнення до гри «bullet: головоломний шутер»,доповнення до гри «bullet: головоломний шутер»,seeded_auto
+desktopgames,доповнення до гри «dune»,доповнення до гри «dune»,seeded_auto
+desktopgames,доповнення до гри «evergreen. зелена планета»,доповнення до гри «evergreen. зелена планета»,seeded_auto
+desktopgames,доповнення до гри «roll player»,доповнення до гри «roll player»,seeded_auto
+desktopgames,доповнення до гри «root»,доповнення до гри «root»,seeded_auto
+desktopgames,доповнення до гри «seti: пошуки позаземного розуму»,доповнення до гри «seti: пошуки позаземного розуму»,seeded_auto
+desktopgames,доповнення до гри «війна персня»,доповнення до гри «війна персня»,seeded_auto
+desktopgames,доповнення до гри «загублені руїни арнаку»,доповнення до гри «загублені руїни арнаку»,seeded_auto
+desktopgames,доповнення до гри «клинок і чаклунство: безсмертні душі»,доповнення до гри «клинок і чаклунство: безсмертні душі»,seeded_auto
+desktopgames,доповнення до гри «кольт експрес»,доповнення до гри «кольт експрес»,seeded_auto
+desktopgames,доповнення до гри «коса»,доповнення до гри «коса»,seeded_auto
+desktopgames,доповнення до гри «крила»,доповнення до гри «крила»,seeded_auto
+desktopgames,доповнення до гри «морок пітьми. пеклопроходці»,доповнення до гри «морок пітьми. пеклопроходці»,seeded_auto
+desktopgames,доповнення до гри «немезида. відплата»,доповнення до гри «немезида. відплата»,seeded_auto
+desktopgames,доповнення до гри «новий ковчег»,доповнення до гри «новий ковчег»,seeded_auto
+desktopgames,доповнення до гри «пандемія»,доповнення до гри «пандемія»,seeded_auto
+desktopgames,доповнення до гри «підводні міста»,доповнення до гри «підводні міста»,seeded_auto
+desktopgames,доповнення до гри «шлях героя»,доповнення до гри «шлях героя»,seeded_auto
+desktopgames,доповнення до гри діксіт (dixit),доповнення до гри діксіт (dixit),seeded_auto
+desktopgames,доповнення до гри клинок і чаклунство: безсмертні душі,доповнення до гри клинок і чаклунство: безсмертні душі,seeded_auto
+desktopgames,доповнення до гри тераформування марса,доповнення до гри тераформування марса,seeded_auto
+desktopgames,доповнення до гри шкідник,доповнення до гри шкідник,seeded_auto
 desktopgames,доповнення до кооперативної гри,доповнення до кооперативної гри,seeded_auto
 desktopgames,доповнення до кооперативної карткової рольової гри,доповнення до кооперативної карткової рольової гри,seeded_auto
-desktopgames,доповнення до настольної гри «Carcassonne»,доповнення до настольної гри «Carcassonne»,seeded_auto
-desktopgames,"доповнення до настільної гри ""Суцільна Пітьма""","доповнення до настільної гри ""Суцільна Пітьма""",seeded_auto
-desktopgames,доповнення до настільної гри 7 Чудес: Дуель,доповнення до настільної гри 7 Чудес: Дуель,seeded_auto
-desktopgames,доповнення до настільної гри Alchemists,доповнення до настільної гри Alchemists,seeded_auto
-desktopgames,доповнення до настільної гри Aristeia! Core,доповнення до настільної гри Aristeia! Core,seeded_auto
-desktopgames,доповнення до настільної гри Dixit (Діксіт),доповнення до настільної гри Dixit (Діксіт),seeded_auto
-desktopgames,доповнення до настільної гри Draftosaurus,доповнення до настільної гри Draftosaurus,seeded_auto
-desktopgames,доповнення до настільної гри Dungeons & Dragons: Three-Dragon Ante,доповнення до настільної гри Dungeons & Dragons: Three-Dragon Ante,seeded_auto
-desktopgames,доповнення до настільної гри Elder Sign,доповнення до настільної гри Elder Sign,seeded_auto
-desktopgames,доповнення до настільної гри Eldritch Horror,доповнення до настільної гри Eldritch Horror,seeded_auto
-desktopgames,доповнення до настільної гри Marvel Champions: The Card Game,доповнення до настільної гри Marvel Champions: The Card Game,seeded_auto
-desktopgames,доповнення до настільної гри Mice and Mystics,доповнення до настільної гри Mice and Mystics,seeded_auto
-desktopgames,доповнення до настільної гри Ride the Rails,доповнення до настільної гри Ride the Rails,seeded_auto
-desktopgames,доповнення до настільної гри Roll for the Galaxy,доповнення до настільної гри Roll for the Galaxy,seeded_auto
-desktopgames,доповнення до настільної гри S.T.A.L.K.E.R.,доповнення до настільної гри S.T.A.L.K.E.R.,seeded_auto
-desktopgames,доповнення до настільної гри S.T.A.L.K.E.R. The Board Game,доповнення до настільної гри S.T.A.L.K.E.R. The Board Game,seeded_auto
-desktopgames,доповнення до настільної гри Star Wars: Imperial Assault,доповнення до настільної гри Star Wars: Imperial Assault,seeded_auto
-desktopgames,доповнення до настільної гри Star Wars: X-Wing Miniatures Game,доповнення до настільної гри Star Wars: X-Wing Miniatures Game,seeded_auto
-desktopgames,доповнення до настільної гри T.I.M.E. Stories,доповнення до настільної гри T.I.M.E. Stories,seeded_auto
-desktopgames,доповнення до настільної гри Talisman,доповнення до настільної гри Talisman,seeded_auto
-desktopgames,доповнення до настільної гри Ticket to Ride,доповнення до настільної гри Ticket to Ride,seeded_auto
-desktopgames,доповнення до настільної гри « CATAN »,доповнення до настільної гри « CATAN »,seeded_auto
-desktopgames,доповнення до настільної гри « Новий Ковчег »,доповнення до настільної гри « Новий Ковчег »,seeded_auto
-desktopgames,доповнення до настільної гри « Фростпанк »,доповнення до настільної гри « Фростпанк »,seeded_auto
-desktopgames,доповнення до настільної гри «7 Wonders»,доповнення до настільної гри «7 Wonders»,seeded_auto
-desktopgames,доповнення до настільної гри «Carcassonne» Наклад: ОБМЕЖЕНИЙ,доповнення до настільної гри «Carcassonne» Наклад: ОБМЕЖЕНИЙ,seeded_auto
-desktopgames,доповнення до настільної гри «Catan»,доповнення до настільної гри «Catan»,seeded_auto
-desktopgames,доповнення до настільної гри «Clank! In Space»,доповнення до настільної гри «Clank! In Space»,seeded_auto
-desktopgames,доповнення до настільної гри «Final Girl»,доповнення до настільної гри «Final Girl»,seeded_auto
-desktopgames,доповнення до настільної гри «Glen More II: Chronicles»,доповнення до настільної гри «Glen More II: Chronicles»,seeded_auto
-desktopgames,доповнення до настільної гри «Horizon Zero Dawn: The Board Game»,доповнення до настільної гри «Horizon Zero Dawn: The Board Game»,seeded_auto
-desktopgames,доповнення до настільної гри «Marvel Champions: The Card Game»,доповнення до настільної гри «Marvel Champions: The Card Game»,seeded_auto
-desktopgames,доповнення до настільної гри «Marvel United: Українське видання»,доповнення до настільної гри «Marvel United: Українське видання»,seeded_auto
-desktopgames,доповнення до настільної гри «Nemesis»,доповнення до настільної гри «Nemesis»,seeded_auto
-desktopgames,доповнення до настільної гри «Onitama»,доповнення до настільної гри «Onitama»,seeded_auto
-desktopgames,доповнення до настільної гри «Resident Evil 3: The Board Game»,доповнення до настільної гри «Resident Evil 3: The Board Game»,seeded_auto
-desktopgames,доповнення до настільної гри «Root»,доповнення до настільної гри «Root»,seeded_auto
-desktopgames,доповнення до настільної гри «This War of Mine»,доповнення до настільної гри «This War of Mine»,seeded_auto
-desktopgames,доповнення до настільної гри «War Chest»,доповнення до настільної гри «War Chest»,seeded_auto
-desktopgames,доповнення до настільної гри «Азул»,доповнення до настільної гри «Азул»,seeded_auto
-desktopgames,доповнення до настільної гри «Безодня»,доповнення до настільної гри «Безодня»,seeded_auto
-desktopgames,доповнення до настільної гри «Білий замок»,доповнення до настільної гри «Білий замок»,seeded_auto
-desktopgames,доповнення до настільної гри «Відьмак. Старий світ - Делюкс видання»,доповнення до настільної гри «Відьмак. Старий світ - Делюкс видання»,seeded_auto
-desktopgames,доповнення до настільної гри «Дюна: Імперіум»,доповнення до настільної гри «Дюна: Імперіум»,seeded_auto
-desktopgames,доповнення до настільної гри «Жах Аркгема. Карткова гра: Спадщина Данвіча»,доповнення до настільної гри «Жах Аркгема. Карткова гра: Спадщина Данвіча»,seeded_auto
-desktopgames,доповнення до настільної гри «Жах Аркгема. Третя редакція»,доповнення до настільної гри «Жах Аркгема. Третя редакція»,seeded_auto
-desktopgames,доповнення до настільної гри «Живопис»,доповнення до настільної гри «Живопис»,seeded_auto
-desktopgames,доповнення до настільної гри «Загублені руїни Арнаку»,доповнення до настільної гри «Загублені руїни Арнаку»,seeded_auto
-desktopgames,доповнення до настільної гри «Звір»,доповнення до настільної гри «Звір»,seeded_auto
-desktopgames,доповнення до настільної гри «Картографи»,доповнення до настільної гри «Картографи»,seeded_auto
-desktopgames,доповнення до настільної гри «Коса»,доповнення до настільної гри «Коса»,seeded_auto
-desktopgames,доповнення до настільної гри «Левада»,доповнення до настільної гри «Левада»,seeded_auto
-desktopgames,доповнення до настільної гри «Немезида»,доповнення до настільної гри «Немезида»,seeded_auto
-desktopgames,доповнення до настільної гри «Нескінченна Зима: Палеоамериканці»,доповнення до настільної гри «Нескінченна Зима: Палеоамериканці»,seeded_auto
-desktopgames,доповнення до настільної гри «Острів Котів»,доповнення до настільної гри «Острів Котів»,seeded_auto
-desktopgames,доповнення до настільної гри «Пройдисвіти Кведлінбурга»,доповнення до настільної гри «Пройдисвіти Кведлінбурга»,seeded_auto
-desktopgames,доповнення до настільної гри «Саґрада»,доповнення до настільної гри «Саґрада»,seeded_auto
-desktopgames,доповнення до настільної гри «Селестия»,доповнення до настільної гри «Селестия»,seeded_auto
-desktopgames,доповнення до настільної гри «Селестія»,доповнення до настільної гри «Селестія»,seeded_auto
-desktopgames,доповнення до настільної гри «Сплячі Боги»,доповнення до настільної гри «Сплячі Боги»,seeded_auto
-desktopgames,доповнення до настільної гри «Таверни Тіфенталя»,доповнення до настільної гри «Таверни Тіфенталя»,seeded_auto
-desktopgames,доповнення до настільної гри «Тераформування Марса»,доповнення до настільної гри «Тераформування Марса»,seeded_auto
-desktopgames,доповнення до настільної гри «Уві Сні і Наяву»,доповнення до настільної гри «Уві Сні і Наяву»,seeded_auto
-desktopgames,доповнення до настільної гри «Уламки Нескінченності»,доповнення до настільної гри «Уламки Нескінченності»,seeded_auto
-desktopgames,"доповнення до настільної гри Агентство ""Час ""","доповнення до настільної гри Агентство ""Час """,seeded_auto
-desktopgames,доповнення до настільної гри Агентство Час,доповнення до настільної гри Агентство Час,seeded_auto
-desktopgames,доповнення до настільної гри Алхіміки,доповнення до настільної гри Алхіміки,seeded_auto
-desktopgames,доповнення до настільної гри Виноробство,доповнення до настільної гри Виноробство,seeded_auto
-desktopgames,доповнення до настільної гри Війна Персня,доповнення до настільної гри Війна Персня,seeded_auto
-desktopgames,доповнення до настільної гри Війна Персня: Друге видання,доповнення до настільної гри Війна Персня: Друге видання,seeded_auto
-desktopgames,доповнення до настільної гри Війна Персня: Карткова гра,доповнення до настільної гри Війна Персня: Карткова гра,seeded_auto
-desktopgames,доповнення до настільної гри Загублені руїни Арнаку,доповнення до настільної гри Загублені руїни Арнаку,seeded_auto
-desktopgames,доповнення до настільної гри Тобаґо,доповнення до настільної гри Тобаґо,seeded_auto
-desktopgames,доповнення до настільної гри Уламки Нескінченності,доповнення до настільної гри Уламки Нескінченності,seeded_auto
-desktopgames,доповнення до настільної гри Хижа Планета,доповнення до настільної гри Хижа Планета,seeded_auto
-desktopgames,доповнення до ігор «Дюна: Імперіум — Піднесення» та «Дюна: Імперіум»,доповнення до ігор «Дюна: Імперіум — Піднесення» та «Дюна: Імперіум»,seeded_auto
+desktopgames,доповнення до настольної гри «carcassonne»,доповнення до настольної гри «carcassonne»,seeded_auto
+desktopgames,"доповнення до настільної гри ""суцільна пітьма""","доповнення до настільної гри ""суцільна пітьма""",seeded_auto
+desktopgames,доповнення до настільної гри 7 чудес: дуель,доповнення до настільної гри 7 чудес: дуель,seeded_auto
+desktopgames,доповнення до настільної гри alchemists,доповнення до настільної гри alchemists,seeded_auto
+desktopgames,доповнення до настільної гри aristeia! core,доповнення до настільної гри aristeia! core,seeded_auto
+desktopgames,доповнення до настільної гри dixit (діксіт),доповнення до настільної гри dixit (діксіт),seeded_auto
+desktopgames,доповнення до настільної гри draftosaurus,доповнення до настільної гри draftosaurus,seeded_auto
+desktopgames,доповнення до настільної гри dungeons & dragons: three-dragon ante,доповнення до настільної гри dungeons & dragons: three-dragon ante,seeded_auto
+desktopgames,доповнення до настільної гри elder sign,доповнення до настільної гри elder sign,seeded_auto
+desktopgames,доповнення до настільної гри eldritch horror,доповнення до настільної гри eldritch horror,seeded_auto
+desktopgames,доповнення до настільної гри game of thrones 2nd ed .,доповнення до настільної гри game of thrones 2nd ed .,seeded_auto
+desktopgames,доповнення до настільної гри marvel champions: the card game,доповнення до настільної гри marvel champions: the card game,seeded_auto
+desktopgames,доповнення до настільної гри mice and mystics,доповнення до настільної гри mice and mystics,seeded_auto
+desktopgames,доповнення до настільної гри ride the rails,доповнення до настільної гри ride the rails,seeded_auto
+desktopgames,доповнення до настільної гри roll for the galaxy,доповнення до настільної гри roll for the galaxy,seeded_auto
+desktopgames,доповнення до настільної гри s.t.a.l.k.e.r.,доповнення до настільної гри s.t.a.l.k.e.r.,seeded_auto
+desktopgames,доповнення до настільної гри s.t.a.l.k.e.r. the board game,доповнення до настільної гри s.t.a.l.k.e.r. the board game,seeded_auto
+desktopgames,доповнення до настільної гри star wars: imperial assault,доповнення до настільної гри star wars: imperial assault,seeded_auto
+desktopgames,доповнення до настільної гри star wars: x-wing miniatures game,доповнення до настільної гри star wars: x-wing miniatures game,seeded_auto
+desktopgames,доповнення до настільної гри t.i.m.e. stories,доповнення до настільної гри t.i.m.e. stories,seeded_auto
+desktopgames,доповнення до настільної гри talisman,доповнення до настільної гри talisman,seeded_auto
+desktopgames,доповнення до настільної гри ticket to ride,доповнення до настільної гри ticket to ride,seeded_auto
+desktopgames,доповнення до настільної гри « catan »,доповнення до настільної гри « catan »,seeded_auto
+desktopgames,доповнення до настільної гри « новий ковчег »,доповнення до настільної гри « новий ковчег »,seeded_auto
+desktopgames,доповнення до настільної гри « фростпанк »,доповнення до настільної гри « фростпанк »,seeded_auto
+desktopgames,доповнення до настільної гри «7 wonders»,доповнення до настільної гри «7 wonders»,seeded_auto
+desktopgames,доповнення до настільної гри «carcassonne» наклад: обмежений,доповнення до настільної гри «carcassonne» наклад: обмежений,seeded_auto
+desktopgames,доповнення до настільної гри «catan»,доповнення до настільної гри «catan»,seeded_auto
+desktopgames,доповнення до настільної гри «clank! in space»,доповнення до настільної гри «clank! in space»,seeded_auto
+desktopgames,доповнення до настільної гри «final girl»,доповнення до настільної гри «final girl»,seeded_auto
+desktopgames,доповнення до настільної гри «glen more ii: chronicles»,доповнення до настільної гри «glen more ii: chronicles»,seeded_auto
+desktopgames,доповнення до настільної гри «horizon zero dawn: the board game»,доповнення до настільної гри «horizon zero dawn: the board game»,seeded_auto
+desktopgames,доповнення до настільної гри «marvel champions: the card game»,доповнення до настільної гри «marvel champions: the card game»,seeded_auto
+desktopgames,доповнення до настільної гри «marvel united: українське видання»,доповнення до настільної гри «marvel united: українське видання»,seeded_auto
+desktopgames,доповнення до настільної гри «nemesis»,доповнення до настільної гри «nemesis»,seeded_auto
+desktopgames,доповнення до настільної гри «onitama»,доповнення до настільної гри «onitama»,seeded_auto
+desktopgames,доповнення до настільної гри «resident evil 3: the board game»,доповнення до настільної гри «resident evil 3: the board game»,seeded_auto
+desktopgames,доповнення до настільної гри «root»,доповнення до настільної гри «root»,seeded_auto
+desktopgames,доповнення до настільної гри «this war of mine»,доповнення до настільної гри «this war of mine»,seeded_auto
+desktopgames,доповнення до настільної гри «war chest»,доповнення до настільної гри «war chest»,seeded_auto
+desktopgames,доповнення до настільної гри «азул»,доповнення до настільної гри «азул»,seeded_auto
+desktopgames,доповнення до настільної гри «безодня»,доповнення до настільної гри «безодня»,seeded_auto
+desktopgames,доповнення до настільної гри «білий замок»,доповнення до настільної гри «білий замок»,seeded_auto
+desktopgames,доповнення до настільної гри «відьмак. старий світ - делюкс видання»,доповнення до настільної гри «відьмак. старий світ - делюкс видання»,seeded_auto
+desktopgames,доповнення до настільної гри «дюна: імперіум»,доповнення до настільної гри «дюна: імперіум»,seeded_auto
+desktopgames,доповнення до настільної гри «жах аркгема. карткова гра: спадщина данвіча»,доповнення до настільної гри «жах аркгема. карткова гра: спадщина данвіча»,seeded_auto
+desktopgames,доповнення до настільної гри «жах аркгема. третя редакція»,доповнення до настільної гри «жах аркгема. третя редакція»,seeded_auto
+desktopgames,доповнення до настільної гри «живопис»,доповнення до настільної гри «живопис»,seeded_auto
+desktopgames,доповнення до настільної гри «загублені руїни арнаку»,доповнення до настільної гри «загублені руїни арнаку»,seeded_auto
+desktopgames,доповнення до настільної гри «звір»,доповнення до настільної гри «звір»,seeded_auto
+desktopgames,доповнення до настільної гри «картографи»,доповнення до настільної гри «картографи»,seeded_auto
+desktopgames,доповнення до настільної гри «коса»,доповнення до настільної гри «коса»,seeded_auto
+desktopgames,доповнення до настільної гри «левада»,доповнення до настільної гри «левада»,seeded_auto
+desktopgames,доповнення до настільної гри «немезида»,доповнення до настільної гри «немезида»,seeded_auto
+desktopgames,доповнення до настільної гри «нескінченна зима: палеоамериканці»,доповнення до настільної гри «нескінченна зима: палеоамериканці»,seeded_auto
+desktopgames,доповнення до настільної гри «острів котів»,доповнення до настільної гри «острів котів»,seeded_auto
+desktopgames,доповнення до настільної гри «пройдисвіти кведлінбурга»,доповнення до настільної гри «пройдисвіти кведлінбурга»,seeded_auto
+desktopgames,доповнення до настільної гри «саґрада»,доповнення до настільної гри «саґрада»,seeded_auto
+desktopgames,доповнення до настільної гри «селестия»,доповнення до настільної гри «селестия»,seeded_auto
+desktopgames,доповнення до настільної гри «селестія»,доповнення до настільної гри «селестія»,seeded_auto
+desktopgames,доповнення до настільної гри «сплячі боги»,доповнення до настільної гри «сплячі боги»,seeded_auto
+desktopgames,доповнення до настільної гри «таверни тіфенталя»,доповнення до настільної гри «таверни тіфенталя»,seeded_auto
+desktopgames,доповнення до настільної гри «тераформування марса»,доповнення до настільної гри «тераформування марса»,seeded_auto
+desktopgames,доповнення до настільної гри «уві сні і наяву»,доповнення до настільної гри «уві сні і наяву»,seeded_auto
+desktopgames,доповнення до настільної гри «уламки нескінченності»,доповнення до настільної гри «уламки нескінченності»,seeded_auto
+desktopgames,"доповнення до настільної гри агентство ""час ""","доповнення до настільної гри агентство ""час """,seeded_auto
+desktopgames,доповнення до настільної гри агентство час,доповнення до настільної гри агентство час,seeded_auto
+desktopgames,доповнення до настільної гри алхіміки,доповнення до настільної гри алхіміки,seeded_auto
+desktopgames,доповнення до настільної гри виноробство,доповнення до настільної гри виноробство,seeded_auto
+desktopgames,доповнення до настільної гри війна персня,доповнення до настільної гри війна персня,seeded_auto
+desktopgames,доповнення до настільної гри війна персня: друге видання,доповнення до настільної гри війна персня: друге видання,seeded_auto
+desktopgames,доповнення до настільної гри війна персня: карткова гра,доповнення до настільної гри війна персня: карткова гра,seeded_auto
+desktopgames,доповнення до настільної гри загублені руїни арнаку,доповнення до настільної гри загублені руїни арнаку,seeded_auto
+desktopgames,доповнення до настільної гри тобаґо,доповнення до настільної гри тобаґо,seeded_auto
+desktopgames,доповнення до настільної гри уламки нескінченності,доповнення до настільної гри уламки нескінченності,seeded_auto
+desktopgames,доповнення до настільної гри хижа планета,доповнення до настільної гри хижа планета,seeded_auto
+desktopgames,доповнення до цолькін: календар майя,доповнення до цолькін: календар майя,seeded_auto
+desktopgames,доповнення до ігор «дюна: імперіум — піднесення» та «дюна: імперіум»,доповнення до ігор «дюна: імперіум — піднесення» та «дюна: імперіум»,seeded_auto
 desktopgames,дорожна,дорожна,seeded_auto
-desktopgames,дорожний варіант чудової гри Аліас (Alias),дорожний варіант чудової гри Аліас (Alias),seeded_auto
+desktopgames,дорожний варіант чудової гри аліас (alias),дорожний варіант чудової гри аліас (alias),seeded_auto
 desktopgames,дорожня,дорожня,seeded_auto
 desktopgames,дорожня магнітна гра,дорожня магнітна гра,seeded_auto
-desktopgames,дорожній варіант гри Аліас (Alias),дорожній варіант гри Аліас (Alias),seeded_auto
-desktopgames,дорослий гумор Видавництво: YellowBox (Україна),дорослий гумор Видавництво: YellowBox (Україна),seeded_auto
+desktopgames,дорожній варіант гри аліас (alias),дорожній варіант гри аліас (alias),seeded_auto
+desktopgames,дорослий гумор видавництво: yellowbox (україна),дорослий гумор видавництво: yellowbox (україна),seeded_auto
 desktopgames,дослідження,дослідження,seeded_auto
 desktopgames,дослідження космосу,дослідження космосу,seeded_auto
 desktopgames,дослідження територій,дослідження територій,seeded_auto
 desktopgames,доісторична,доісторична,seeded_auto
 desktopgames,доісторичні часи,доісторичні часи,seeded_auto
+desktopgames,дракула,дракула,seeded_auto
 desktopgames,драфт,драфт,seeded_auto
 desktopgames,драфт дій,драфт дій,seeded_auto
 desktopgames,драфт карт,драфт карт,seeded_auto
@@ -408,6 +330,7 @@ desktopgames,дуельна,дуельна,seeded_auto
 desktopgames,дуельна військова стратегія,дуельна військова стратегія,seeded_auto
 desktopgames,дуельна карткова гра,дуельна карткова гра,seeded_auto
 desktopgames,дуельна стратегія,дуельна стратегія,seeded_auto
+desktopgames,дюна,дюна,seeded_auto
 desktopgames,економіка,економіка,seeded_auto
 desktopgames,економічна,економічна,seeded_auto
 desktopgames,економічна (про шантаж,економічна (про шантаж,seeded_auto
@@ -415,38 +338,48 @@ desktopgames,економічна карткова стратегія,еконо
 desktopgames,економічна стратегія,економічна стратегія,seeded_auto
 desktopgames,економічна стратегія на кубиках,економічна стратегія на кубиках,seeded_auto
 desktopgames,економічна індустріальна стратегія,економічна індустріальна стратегія,seeded_auto
+desktopgames,економічні,економічні,seeded_auto
 desktopgames,еротична,еротична,seeded_auto
 desktopgames,жартівлива,жартівлива,seeded_auto
+desktopgames,жахи,жахи,seeded_auto
 desktopgames,жахи з мініатюрами,жахи з мініатюрами,seeded_auto
+desktopgames,жахи лавкрафта,жахи лавкрафта,seeded_auto
 desktopgames,жива класика,жива класика,seeded_auto
+desktopgames,жкг,жкг,seeded_auto
+desktopgames,жкг(жива карткова гра),жкг(жива карткова гра),seeded_auto
 desktopgames,з активною взаємодією,з активною взаємодією,seeded_auto
 desktopgames,з кубиками,з кубиками,seeded_auto
-desktopgames,з кубиками Видавець: Ігромаг (Україна),з кубиками Видавець: Ігромаг (Україна),seeded_auto
+desktopgames,з кубиками видавець: ігромаг (україна),з кубиками видавець: ігромаг (україна),seeded_auto
 desktopgames,з кубиком,з кубиком,seeded_auto
 desktopgames,з мініатюрами,з мініатюрами,seeded_auto
 desktopgames,з прихованими ролями,з прихованими ролями,seeded_auto
 desktopgames,з простими правилами,з простими правилами,seeded_auto
 desktopgames,з таємними ролями,з таємними ролями,seeded_auto
+desktopgames,залізниця,залізниця,seeded_auto
 desktopgames,збір комбінацій,збір комбінацій,seeded_auto
 desktopgames,збір сетів,збір сетів,seeded_auto
 desktopgames,змагальна,змагальна,seeded_auto
 desktopgames,змагання,змагання,seeded_auto
 desktopgames,зомбі,зомбі,seeded_auto
 desktopgames,зомбіапокаліпсис,зомбіапокаліпсис,seeded_auto
+desktopgames,зоряні війни,зоряні війни,seeded_auto
+desktopgames,зі зрадником,зі зрадником,seeded_auto
 desktopgames,зілізниця,зілізниця,seeded_auto
 desktopgames,казка,казка,seeded_auto
-desktopgames,казка Видавець: Gamewright (США),казка Видавець: Gamewright (США),seeded_auto
+desktopgames,казка видавець: gamewright (сша),казка видавець: gamewright (сша),seeded_auto
 desktopgames,казки,казки,seeded_auto
 desktopgames,казуальна,казуальна,seeded_auto
 desktopgames,карти,карти,seeded_auto
 desktopgames,карткова,карткова,seeded_auto
 desktopgames,карткова гра,карткова гра,seeded_auto
+desktopgames,карткова гра видавець: hobby world,карткова гра видавець: hobby world,seeded_auto
 desktopgames,карткова для вечірок,карткова для вечірок,seeded_auto
 desktopgames,карткова для дітей,карткова для дітей,seeded_auto
 desktopgames,карткова дуельна гра,карткова дуельна гра,seeded_auto
 desktopgames,карткова дуельна стратегія,карткова дуельна стратегія,seeded_auto
 desktopgames,карткова економічна стратегія,карткова економічна стратегія,seeded_auto
 desktopgames,карткова з завданнями,карткова з завданнями,seeded_auto
+desktopgames,карткова кооперативна гра,карткова кооперативна гра,seeded_auto
 desktopgames,карткова настільна гра,карткова настільна гра,seeded_auto
 desktopgames,карткова рольова стратегія для компанії,карткова рольова стратегія для компанії,seeded_auto
 desktopgames,карткова стратегія,карткова стратегія,seeded_auto
@@ -460,17 +393,19 @@ desktopgames,класика,класика,seeded_auto
 desktopgames,класична,класична,seeded_auto
 desktopgames,класична абстрактна гра,класична абстрактна гра,seeded_auto
 desktopgames,класична гра,класична гра,seeded_auto
-desktopgames,класична гра Мафія,класична гра Мафія,seeded_auto
+desktopgames,класична гра мафія,класична гра мафія,seeded_auto
+desktopgames,класична гра мафія у новому виконанні,класична гра мафія у новому виконанні,seeded_auto
 desktopgames,класична китайська гра,класична китайська гра,seeded_auto
 desktopgames,класичний сімейний єврогейм,класичний сімейний єврогейм,seeded_auto
 desktopgames,класичні настільні ігри,класичні настільні ігри,seeded_auto
 desktopgames,кмітлива лічба,кмітлива лічба,seeded_auto
 desktopgames,книга,книга,seeded_auto
 desktopgames,книга правил та сценаріїв,книга правил та сценаріїв,seeded_auto
-desktopgames,книга правил та сценаріїв для варгейма Warhammer 40000,книга правил та сценаріїв для варгейма Warhammer 40000,seeded_auto
+desktopgames,книга правил та сценаріїв для варгейма warhammer 40000,книга правил та сценаріїв для варгейма warhammer 40000,seeded_auto
 desktopgames,книга правил і сценаріїв,книга правил і сценаріїв,seeded_auto
 desktopgames,книга пригод,книга пригод,seeded_auto
 desktopgames,когнітивна,когнітивна,seeded_auto
+desktopgames,кожен сам за себе,кожен сам за себе,seeded_auto
 desktopgames,колекційна карткова дуельна стратегія,колекційна карткова дуельна стратегія,seeded_auto
 desktopgames,колекційна карткова стратегія,колекційна карткова стратегія,seeded_auto
 desktopgames,колобудівна,колобудівна,seeded_auto
@@ -483,29 +418,30 @@ desktopgames,колодобудівна стратегія,колодобуді�
 desktopgames,командна,командна,seeded_auto
 desktopgames,командна гра на виживання,командна гра на виживання,seeded_auto
 desktopgames,командна для вечірок,командна для вечірок,seeded_auto
+desktopgames,командний,командний,seeded_auto
 desktopgames,комахи,комахи,seeded_auto
 desktopgames,компактна,компактна,seeded_auto
 desktopgames,компанійська,компанійська,seeded_auto
 desktopgames,компанійська алкогольна гра для вечірок,компанійська алкогольна гра для вечірок,seeded_auto
 desktopgames,комплект,комплект,seeded_auto
-desktopgames,комплект « Крила + Птахи Азії + Фан Арт Пак »,комплект « Крила + Птахи Азії + Фан Арт Пак »,seeded_auto
-desktopgames,комплект « Кримінальні Хроніки: 1400 + VR-окуляри »,комплект « Кримінальні Хроніки: 1400 + VR-окуляри »,seeded_auto
+desktopgames,комплект « крила + птахи азії + фан арт пак »,комплект « крила + птахи азії + фан арт пак »,seeded_auto
+desktopgames,комплект « кримінальні хроніки: 1400 + vr-окуляри »,комплект « кримінальні хроніки: 1400 + vr-окуляри »,seeded_auto
 desktopgames,комплект все і одразу,комплект все і одразу,seeded_auto
-desktopgames,комплект доповнень « Крила: Птахи Азії + Фан Арт Пак »,комплект доповнень « Крила: Птахи Азії + Фан Арт Пак »,seeded_auto
-desktopgames,комплект доповнень до гри « Нескінченна зима »,комплект доповнень до гри « Нескінченна зима »,seeded_auto
-desktopgames,комплект доповнень до гри «Нескінченна Зима»,комплект доповнень до гри «Нескінченна Зима»,seeded_auto
-desktopgames,комплект доповнень до настільної гри «Картографи»,комплект доповнень до настільної гри «Картографи»,seeded_auto
+desktopgames,комплект доповнень « крила: птахи азії + фан арт пак »,комплект доповнень « крила: птахи азії + фан арт пак »,seeded_auto
+desktopgames,комплект доповнень до гри « нескінченна зима »,комплект доповнень до гри « нескінченна зима »,seeded_auto
+desktopgames,комплект доповнень до гри «нескінченна зима»,комплект доповнень до гри «нескінченна зима»,seeded_auto
+desktopgames,комплект доповнень до настільної гри «картографи»,комплект доповнень до настільної гри «картографи»,seeded_auto
 desktopgames,комплект допоміжних карт,комплект допоміжних карт,seeded_auto
-desktopgames,комплект допоміжних карт для варгейма Warhammer Age of Sigmar,комплект допоміжних карт для варгейма Warhammer Age of Sigmar,seeded_auto
-desktopgames,комплект допоміжних карт для гри Warhammer Age of Sigmar,комплект допоміжних карт для гри Warhammer Age of Sigmar,seeded_auto
-desktopgames,комплект настільних ігор « 7 Чудес: Дуель + Агора »,комплект настільних ігор « 7 Чудес: Дуель + Агора »,seeded_auto
-desktopgames,комплект настільних ігор « Вогнетвір + Змієвир »,комплект настільних ігор « Вогнетвір + Змієвир »,seeded_auto
-desktopgames,комплект настільних ігор « Земля + Левада »,комплект настільних ігор « Земля + Левада »,seeded_auto
-desktopgames,комплект настільних ігор « Маленька Факторія + Маленьке містечко »,комплект настільних ігор « Маленька Факторія + Маленьке містечко »,seeded_auto
-desktopgames,комплект настільних ігор « Париж: Місто Вогнів + Цезар! »,комплект настільних ігор « Париж: Місто Вогнів + Цезар! »,seeded_auto
-desktopgames,комплект настільних ігор « Пекельний Трамвай + Цинічні Історії »,комплект настільних ігор « Пекельний Трамвай + Цинічні Історії »,seeded_auto
-desktopgames,комплект настільних ігор « Топ 10 + Мечі наголо »,комплект настільних ігор « Топ 10 + Мечі наголо »,seeded_auto
-desktopgames,комплект« Крила + доповнення Птахи Азії »,комплект« Крила + доповнення Птахи Азії »,seeded_auto
+desktopgames,комплект допоміжних карт для варгейма warhammer age of sigmar,комплект допоміжних карт для варгейма warhammer age of sigmar,seeded_auto
+desktopgames,комплект допоміжних карт для гри warhammer age of sigmar,комплект допоміжних карт для гри warhammer age of sigmar,seeded_auto
+desktopgames,комплект настільних ігор « 7 чудес: дуель + агора »,комплект настільних ігор « 7 чудес: дуель + агора »,seeded_auto
+desktopgames,комплект настільних ігор « вогнетвір + змієвир »,комплект настільних ігор « вогнетвір + змієвир »,seeded_auto
+desktopgames,комплект настільних ігор « земля + левада »,комплект настільних ігор « земля + левада »,seeded_auto
+desktopgames,комплект настільних ігор « маленька факторія + маленьке містечко »,комплект настільних ігор « маленька факторія + маленьке містечко »,seeded_auto
+desktopgames,комплект настільних ігор « париж: місто вогнів + цезар! »,комплект настільних ігор « париж: місто вогнів + цезар! »,seeded_auto
+desktopgames,комплект настільних ігор « пекельний трамвай + цинічні історії »,комплект настільних ігор « пекельний трамвай + цинічні історії »,seeded_auto
+desktopgames,комплект настільних ігор « топ 10 + мечі наголо »,комплект настільних ігор « топ 10 + мечі наголо »,seeded_auto
+desktopgames,комплект« крила + доповнення птахи азії »,комплект« крила + доповнення птахи азії »,seeded_auto
 desktopgames,комікс,комікс,seeded_auto
 desktopgames,контроль області,контроль області,seeded_auto
 desktopgames,контроль та розбудова територій,контроль та розбудова територій,seeded_auto
@@ -513,13 +449,14 @@ desktopgames,контроль територій,контроль територ
 desktopgames,контроль території,контроль території,seeded_auto
 desktopgames,кооператив,кооператив,seeded_auto
 desktopgames,кооператив для компанії,кооператив для компанії,seeded_auto
-desktopgames,кооперативна РПГ,кооперативна РПГ,seeded_auto
+desktopgames,кооперативна,кооперативна,seeded_auto
 desktopgames,кооперативна гра,кооперативна гра,seeded_auto
 desktopgames,кооперативна гра для вечірки,кооперативна гра для вечірки,seeded_auto
 desktopgames,кооперативна дитяча гра,кооперативна дитяча гра,seeded_auto
 desktopgames,кооперативна карткова,кооперативна карткова,seeded_auto
 desktopgames,кооперативна карткова гра,кооперативна карткова гра,seeded_auto
 desktopgames,кооперативна карткова гра для компанії,кооперативна карткова гра для компанії,seeded_auto
+desktopgames,кооперативна рпг,кооперативна рпг,seeded_auto
 desktopgames,кооперативна стратегія,кооперативна стратегія,seeded_auto
 desktopgames,кооперативна сімейна карткова стратегія,кооперативна сімейна карткова стратегія,seeded_auto
 desktopgames,кооперативна тематична стратегія,кооперативна тематична стратегія,seeded_auto
@@ -530,7 +467,10 @@ desktopgames,креативна,креативна,seeded_auto
 desktopgames,креативна сімейна гра,креативна сімейна гра,seeded_auto
 desktopgames,креативність,креативність,seeded_auto
 desktopgames,кубики,кубики,seeded_auto
+desktopgames,кіберпанк,кіберпанк,seeded_auto
 desktopgames,лабіринт,лабіринт,seeded_auto
+desktopgames,лавкрафт,лавкрафт,seeded_auto
+desktopgames,легенди видавець: третя планета (україна),легенди видавець: третя планета (україна),seeded_auto
 desktopgames,легка,легка,seeded_auto
 desktopgames,легкий стратегічний варгейм,легкий стратегічний варгейм,seeded_auto
 desktopgames,логіка,логіка,seeded_auto
@@ -544,25 +484,31 @@ desktopgames,літери,літери,seeded_auto
 desktopgames,магнітна,магнітна,seeded_auto
 desktopgames,магія,магія,seeded_auto
 desktopgames,малювання,малювання,seeded_auto
+desktopgames,манчкін,манчкін,seeded_auto
 desktopgames,масштабна асиметрична багаторівнева стратегія,масштабна асиметрична багаторівнева стратегія,seeded_auto
 desktopgames,математика,математика,seeded_auto
 desktopgames,математична,математична,seeded_auto
 desktopgames,мафія,мафія,seeded_auto
 desktopgames,мафія подібна,мафія подібна,seeded_auto
-desktopgames,медитативний драфт з видом на Фудзіяму,медитативний драфт з видом на Фудзіяму,seeded_auto
+desktopgames,медитативний драфт з видом на фудзіяму,медитативний драфт з видом на фудзіяму,seeded_auto
 desktopgames,мемо-гра,мемо-гра,seeded_auto
 desktopgames,менеджмент карт,менеджмент карт,seeded_auto
 desktopgames,мистецтво,мистецтво,seeded_auto
 desktopgames,модульна стратегія,модульна стратегія,seeded_auto
-desktopgames,модульне доповнення до гри Teotihuacan: City of Gods,модульне доповнення до гри Teotihuacan: City of Gods,seeded_auto
+desktopgames,модульне доповнення до гри teotihuacan: city of gods,модульне доповнення до гри teotihuacan: city of gods,seeded_auto
+desktopgames,мозколом чи гірчичник на голову,мозколом чи гірчичник на голову,seeded_auto
+desktopgames,монополія,монополія,seeded_auto
+desktopgames,монополія в дорогу,монополія в дорогу,seeded_auto
 desktopgames,монстри,монстри,seeded_auto
 desktopgames,море,море,seeded_auto
 desktopgames,морська стратегія,морська стратегія,seeded_auto
+desktopgames,морський бій в дорогу,морський бій в дорогу,seeded_auto
+desktopgames,мосігра,мосігра,seeded_auto
 desktopgames,мульфільми,мульфільми,seeded_auto
-desktopgames,мініатюра для конверсії мініатюр варгейма Warhammer 40000,мініатюра для конверсії мініатюр варгейма Warhammer 40000,seeded_auto
-desktopgames,мініатюри до настільної гри «Таємниці Замку Карак»,мініатюри до настільної гри «Таємниці Замку Карак»,seeded_auto
+desktopgames,мініатюра для конверсії мініатюр варгейма warhammer 40000,мініатюра для конверсії мініатюр варгейма warhammer 40000,seeded_auto
+desktopgames,мініатюри до настільної гри «таємниці замку карак»,мініатюри до настільної гри «таємниці замку карак»,seeded_auto
 desktopgames,мінігра,мінігра,seeded_auto
-desktopgames,мінідоповнення до настільної гри «Таємні Лідери»,мінідоповнення до настільної гри «Таємні Лідери»,seeded_auto
+desktopgames,мінідоповнення до настільної гри «таємні лідери»,мінідоповнення до настільної гри «таємні лідери»,seeded_auto
 desktopgames,міплплейсмент,міплплейсмент,seeded_auto
 desktopgames,містика,містика,seeded_auto
 desktopgames,містобудування,містобудування,seeded_auto
@@ -586,6 +532,7 @@ desktopgames,на дедукцію,на дедукцію,seeded_auto
 desktopgames,на дрібну моторику та тактильне сприйняття,на дрібну моторику та тактильне сприйняття,seeded_auto
 desktopgames,на збір сетів,на збір сетів,seeded_auto
 desktopgames,на координацію,на координацію,seeded_auto
+desktopgames,на кубиках,на кубиках,seeded_auto
 desktopgames,на логіку,на логіку,seeded_auto
 desktopgames,на магнітах,на магнітах,seeded_auto
 desktopgames,на основі оповідання,на основі оповідання,seeded_auto
@@ -596,6 +543,7 @@ desktopgames,на реакцію,на реакцію,seeded_auto
 desktopgames,на розвиток емоційного інтелекту,на розвиток емоційного інтелекту,seeded_auto
 desktopgames,на слова,на слова,seeded_auto
 desktopgames,на спритність,на спритність,seeded_auto
+desktopgames,на спритність та увагу,на спритність та увагу,seeded_auto
 desktopgames,на увагу,на увагу,seeded_auto
 desktopgames,на увагу та реакцію,на увагу та реакцію,seeded_auto
 desktopgames,на увагу та швидкість,на увагу та швидкість,seeded_auto
@@ -607,59 +555,60 @@ desktopgames,на швидкість,на швидкість,seeded_auto
 desktopgames,на швидкість реакції,на швидкість реакції,seeded_auto
 desktopgames,на швидкість та увагу,на швидкість та увагу,seeded_auto
 desktopgames,на швидкість і реакцію,на швидкість і реакцію,seeded_auto
-desktopgames,набор карт для варгейма Warhammer Age of Sigmar,набор карт для варгейма Warhammer Age of Sigmar,seeded_auto
+desktopgames,набор карт для варгейма warhammer age of sigmar,набор карт для варгейма warhammer age of sigmar,seeded_auto
 desktopgames,набір,набір,seeded_auto
-desktopgames,набір аксесуарів для варгейма Warhammer 40000,набір аксесуарів для варгейма Warhammer 40000,seeded_auto
-desktopgames,набір аксесуарів для варгейма Warhammer Age of Sigmar,набір аксесуарів для варгейма Warhammer Age of Sigmar,seeded_auto
-desktopgames,набір аксесуарів для мініатюр варгейма Warhammer 40000,набір аксесуарів для мініатюр варгейма Warhammer 40000,seeded_auto
-desktopgames,набір аксесуарів для мініатюр варгейма Warhammer Age of Sigmar і Warhammer 40000,набір аксесуарів для мініатюр варгейма Warhammer Age of Sigmar і Warhammer 40000,seeded_auto
-desktopgames,набір аксесуарів до настільної гри «Лісовий Затишок»,набір аксесуарів до настільної гри «Лісовий Затишок»,seeded_auto
-desktopgames,набір групових підставок для масових ігрових битв у Warhammer 40000,набір групових підставок для масових ігрових битв у Warhammer 40000,seeded_auto
+desktopgames,набір аксесуарів для варгейма warhammer 40000,набір аксесуарів для варгейма warhammer 40000,seeded_auto
+desktopgames,набір аксесуарів для варгейма warhammer age of sigmar,набір аксесуарів для варгейма warhammer age of sigmar,seeded_auto
+desktopgames,набір аксесуарів для мініатюр варгейма warhammer 40000,набір аксесуарів для мініатюр варгейма warhammer 40000,seeded_auto
+desktopgames,набір аксесуарів для мініатюр варгейма warhammer age of sigmar і warhammer 40000,набір аксесуарів для мініатюр варгейма warhammer age of sigmar і warhammer 40000,seeded_auto
+desktopgames,набір аксесуарів до настільної гри «лісовий затишок»,набір аксесуарів до настільної гри «лісовий затишок»,seeded_auto
+desktopgames,набір групових підставок для масових ігрових битв у warhammer 40000,набір групових підставок для масових ігрових битв у warhammer 40000,seeded_auto
 desktopgames,набір дверей переборок для варгейма,набір дверей переборок для варгейма,seeded_auto
-desktopgames,набір для збирання мініатюр для варгейма Middle-earth Strategy Battle Game,набір для збирання мініатюр для варгейма Middle-earth Strategy Battle Game,seeded_auto
-desktopgames,набір для збирання мініатюр для варгейма Warhammer 40000,набір для збирання мініатюр для варгейма Warhammer 40000,seeded_auto
-desktopgames,набір для збирання мініатюр для варгейма Warhammer Age of Sigmar,набір для збирання мініатюр для варгейма Warhammer Age of Sigmar,seeded_auto
-desktopgames,набір для збирання мініатюр для гри Adeptus Titanicus у всесвіті Warhammer 40000,набір для збирання мініатюр для гри Adeptus Titanicus у всесвіті Warhammer 40000,seeded_auto
-desktopgames,набір для збирання мініатюр для гри Aeronautica Imperialis,набір для збирання мініатюр для гри Aeronautica Imperialis,seeded_auto
-desktopgames,набір для збирання мініатюр для гри Blood Bowl,набір для збирання мініатюр для гри Blood Bowl,seeded_auto
-desktopgames,набір для збирання мініатюр для гри Warhammer 40000,набір для збирання мініатюр для гри Warhammer 40000,seeded_auto
-desktopgames,набір для збирання мініатюр для гри Warhammer Age of Sigmar,набір для збирання мініатюр для гри Warhammer Age of Sigmar,seeded_auto
-desktopgames,набір для збирання мініатюр для гри Warhammer Age of Sigmar / 40000,набір для збирання мініатюр для гри Warhammer Age of Sigmar / 40000,seeded_auto
-desktopgames,набір для збирання мініатюри для варгейма Middle-earth Strategy Battle Game,набір для збирання мініатюри для варгейма Middle-earth Strategy Battle Game,seeded_auto
-desktopgames,набір для збирання мініатюри для варгейма Warhammer 40000,набір для збирання мініатюри для варгейма Warhammer 40000,seeded_auto
-desktopgames,набір для збирання мініатюри для варгейма Warhammer Age of Sigmar,набір для збирання мініатюри для варгейма Warhammer Age of Sigmar,seeded_auto
-desktopgames,набір для збирання мініатюри для гри Warhammer,набір для збирання мініатюри для гри Warhammer,seeded_auto
-desktopgames,набір для збирання мініатюри для гри Warhammer 40000,набір для збирання мініатюри для гри Warhammer 40000,seeded_auto
-desktopgames,набір для збирання мініатюри для гри Warhammer Age of Sigmar,набір для збирання мініатюри для гри Warhammer Age of Sigmar,seeded_auto
-desktopgames,набір для збирання мініатюри для гри Warhammer Age of Sigmar (Warhammer 40000),набір для збирання мініатюри для гри Warhammer Age of Sigmar (Warhammer 40000),seeded_auto
-desktopgames,набір для конверсії мініатюр варгейма Warhammer 40000,набір для конверсії мініатюр варгейма Warhammer 40000,seeded_auto
-desktopgames,набір для конверсії мініатюр для варгейма Warhammer 40000,набір для конверсії мініатюр для варгейма Warhammer 40000,seeded_auto
-desktopgames,набір для масових ігрових битв у Warhammer 40000,набір для масових ігрових битв у Warhammer 40000,seeded_auto
-desktopgames,набір для оформлення мініатюр для варгейма Warhammer 40000,набір для оформлення мініатюр для варгейма Warhammer 40000,seeded_auto
-desktopgames,набір доповнень до гри «Carcassonne»,набір доповнень до гри «Carcassonne»,seeded_auto
+desktopgames,набір для збирання мініатюр для варгейма middle-earth strategy battle game,набір для збирання мініатюр для варгейма middle-earth strategy battle game,seeded_auto
+desktopgames,набір для збирання мініатюр для варгейма warhammer 40000,набір для збирання мініатюр для варгейма warhammer 40000,seeded_auto
+desktopgames,набір для збирання мініатюр для варгейма warhammer age of sigmar,набір для збирання мініатюр для варгейма warhammer age of sigmar,seeded_auto
+desktopgames,набір для збирання мініатюр для гри adeptus titanicus у всесвіті warhammer 40000,набір для збирання мініатюр для гри adeptus titanicus у всесвіті warhammer 40000,seeded_auto
+desktopgames,набір для збирання мініатюр для гри aeronautica imperialis,набір для збирання мініатюр для гри aeronautica imperialis,seeded_auto
+desktopgames,набір для збирання мініатюр для гри blood bowl,набір для збирання мініатюр для гри blood bowl,seeded_auto
+desktopgames,набір для збирання мініатюр для гри warhammer 40000,набір для збирання мініатюр для гри warhammer 40000,seeded_auto
+desktopgames,набір для збирання мініатюр для гри warhammer age of sigmar,набір для збирання мініатюр для гри warhammer age of sigmar,seeded_auto
+desktopgames,набір для збирання мініатюр для гри warhammer age of sigmar / 40000,набір для збирання мініатюр для гри warhammer age of sigmar / 40000,seeded_auto
+desktopgames,набір для збирання мініатюри для варгейма middle-earth strategy battle game,набір для збирання мініатюри для варгейма middle-earth strategy battle game,seeded_auto
+desktopgames,набір для збирання мініатюри для варгейма warhammer 40000,набір для збирання мініатюри для варгейма warhammer 40000,seeded_auto
+desktopgames,набір для збирання мініатюри для варгейма warhammer age of sigmar,набір для збирання мініатюри для варгейма warhammer age of sigmar,seeded_auto
+desktopgames,набір для збирання мініатюри для гри warhammer,набір для збирання мініатюри для гри warhammer,seeded_auto
+desktopgames,набір для збирання мініатюри для гри warhammer 40000,набір для збирання мініатюри для гри warhammer 40000,seeded_auto
+desktopgames,набір для збирання мініатюри для гри warhammer age of sigmar,набір для збирання мініатюри для гри warhammer age of sigmar,seeded_auto
+desktopgames,набір для збирання мініатюри для гри warhammer age of sigmar (warhammer 40000),набір для збирання мініатюри для гри warhammer age of sigmar (warhammer 40000),seeded_auto
+desktopgames,набір для конверсії мініатюр варгейма warhammer 40000,набір для конверсії мініатюр варгейма warhammer 40000,seeded_auto
+desktopgames,набір для конверсії мініатюр для варгейма warhammer 40000,набір для конверсії мініатюр для варгейма warhammer 40000,seeded_auto
+desktopgames,набір для масових ігрових битв у warhammer 40000,набір для масових ігрових битв у warhammer 40000,seeded_auto
+desktopgames,набір для оформлення мініатюр для варгейма warhammer 40000,набір для оформлення мініатюр для варгейма warhammer 40000,seeded_auto
+desktopgames,набір доповнень до гри «carcassonne»,набір доповнень до гри «carcassonne»,seeded_auto
 desktopgames,набір карт,набір карт,seeded_auto
-desktopgames,набір карт для варгейма Warhammer 40000,набір карт для варгейма Warhammer 40000,seeded_auto
-desktopgames,набір карт для варгейма Warhammer 40000: Apocalypse,набір карт для варгейма Warhammer 40000: Apocalypse,seeded_auto
-desktopgames,набір карт для варгейма Warhammer Age of Sigmar,набір карт для варгейма Warhammer Age of Sigmar,seeded_auto
-desktopgames,набір карт для гри Blood Bowl,набір карт для гри Blood Bowl,seeded_auto
-desktopgames,набір карт для колекційної карткової гри Magic: The Gathering,набір карт для колекційної карткової гри Magic: The Gathering,seeded_auto
+desktopgames,набір карт для варгейма warhammer 40000,набір карт для варгейма warhammer 40000,seeded_auto
+desktopgames,набір карт для варгейма warhammer 40000: apocalypse,набір карт для варгейма warhammer 40000: apocalypse,seeded_auto
+desktopgames,набір карт для варгейма warhammer age of sigmar,набір карт для варгейма warhammer age of sigmar,seeded_auto
+desktopgames,набір карт для гри blood bowl,набір карт для гри blood bowl,seeded_auto
+desktopgames,набір карт для колекційної карткової гри magic: the gathering,набір карт для колекційної карткової гри magic: the gathering,seeded_auto
 desktopgames,набір карт тактик,набір карт тактик,seeded_auto
 desktopgames,набір кубиків,набір кубиків,seeded_auto
-desktopgames,набір кубиків для гри за Білих Шрамів у Warhammer 40000,набір кубиків для гри за Білих Шрамів у Warhammer 40000,seeded_auto
-desktopgames,набір мініатюр (загонів) для гри Warhammer Underworlds: Beastgrave,набір мініатюр (загонів) для гри Warhammer Underworlds: Beastgrave,seeded_auto
-desktopgames,набір мініатюр для варгейма Necromunda у всесвіті Warhammer 40000,набір мініатюр для варгейма Necromunda у всесвіті Warhammer 40000,seeded_auto
-desktopgames,набір мініатюр для варгейма Warhammer 40000,набір мініатюр для варгейма Warhammer 40000,seeded_auto
-desktopgames,набір мініатюр до рольової настільної гри «Animal Adventures RPG Starter Set»,набір мініатюр до рольової настільної гри «Animal Adventures RPG Starter Set»,seeded_auto
+desktopgames,набір кубиків для гри за білих шрамів у warhammer 40000,набір кубиків для гри за білих шрамів у warhammer 40000,seeded_auto
+desktopgames,набір мініатюр (загонів) для гри warhammer underworlds: beastgrave,набір мініатюр (загонів) для гри warhammer underworlds: beastgrave,seeded_auto
+desktopgames,набір мініатюр для варгейма necromunda у всесвіті warhammer 40000,набір мініатюр для варгейма necromunda у всесвіті warhammer 40000,seeded_auto
+desktopgames,набір мініатюр для варгейма warhammer 40000,набір мініатюр для варгейма warhammer 40000,seeded_auto
+desktopgames,набір мініатюр до рольової настільної гри «animal adventures rpg starter set»,набір мініатюр до рольової настільної гри «animal adventures rpg starter set»,seeded_auto
 desktopgames,набір навчальних матеріалів для дітей,набір навчальних матеріалів для дітей,seeded_auto
 desktopgames,набір підставок для мініатюр,набір підставок для мініатюр,seeded_auto
-desktopgames,набір розширення Warhammer 40000: Kill Team,набір розширення Warhammer 40000: Kill Team,seeded_auto
-desktopgames,набір фігурок для настільної гри « Кіклади. Легендарне видання »,набір фігурок для настільної гри « Кіклади. Легендарне видання »,seeded_auto
+desktopgames,набір розширення warhammer 40000: kill team,набір розширення warhammer 40000: kill team,seeded_auto
+desktopgames,набір фігурок для настільної гри « кіклади. легендарне видання »,набір фігурок для настільної гри « кіклади. легендарне видання »,seeded_auto
 desktopgames,навчальна,навчальна,seeded_auto
 desktopgames,навчальна карткова гра,навчальна карткова гра,seeded_auto
 desktopgames,найкраща гра 2016,найкраща гра 2016,seeded_auto
 desktopgames,напівкооператив,напівкооператив,seeded_auto
 desktopgames,напівкооперативна,напівкооперативна,seeded_auto
 desktopgames,напівкооперативна стратегія,напівкооперативна стратегія,seeded_auto
+desktopgames,напівкооперативний (команда проти гравця),напівкооперативний (команда проти гравця),seeded_auto
 desktopgames,напівкооперативний горор,напівкооперативний горор,seeded_auto
 desktopgames,настільна гра,настільна гра,seeded_auto
 desktopgames,настільна карткова гра в сетінгу стародавнього часу,настільна карткова гра в сетінгу стародавнього часу,seeded_auto
@@ -669,15 +618,18 @@ desktopgames,науково-популярна,науково-популярна
 desktopgames,науково-фантастична,науково-фантастична,seeded_auto
 desktopgames,науково-фантастична пригодницька,науково-фантастична пригодницька,seeded_auto
 desktopgames,науково-фантастична стратегія,науково-фантастична стратегія,seeded_auto
-desktopgames,науково-фантастична стратегія Видавництво: Gale Force Nine,науково-фантастична стратегія Видавництво: Gale Force Nine,seeded_auto
-desktopgames,неопренове ігрове поле для гри СЕРП,неопренове ігрове поле для гри СЕРП,seeded_auto
+desktopgames,науково-фантастична стратегія видавництво: gale force nine,науково-фантастична стратегія видавництво: gale force nine,seeded_auto
+desktopgames,неопренове ігрове поле для гри серп,неопренове ігрове поле для гри серп,seeded_auto
+desktopgames,новий світ,новий світ,seeded_auto
+desktopgames,нрі,нрі,seeded_auto
 desktopgames,облаштування територій,облаштування територій,seeded_auto
 desktopgames,облаштування і контроль територій,облаштування і контроль територій,seeded_auto
-desktopgames,ознайомлювальний набір для ігор у світі Warhammer Age of Sigmar,ознайомлювальний набір для ігор у світі Warhammer Age of Sigmar,seeded_auto
+desktopgames,ознайомлювальний набір для ігор у світі warhammer age of sigmar,ознайомлювальний набір для ігор у світі warhammer age of sigmar,seeded_auto
 desktopgames,оповідна,оповідна,seeded_auto
 desktopgames,пазл,пазл,seeded_auto
 desktopgames,пазли,пазли,seeded_auto
 desktopgames,пам'ять,пам'ять,seeded_auto
+desktopgames,пандемія,пандемія,seeded_auto
 desktopgames,папір та олівець,папір та олівець,seeded_auto
 desktopgames,пародія,пародія,seeded_auto
 desktopgames,пасьянс сновидінь,пасьянс сновидінь,seeded_auto
@@ -698,27 +650,29 @@ desktopgames,політика,політика,seeded_auto
 desktopgames,постапокаліпсис,постапокаліпсис,seeded_auto
 desktopgames,постер,постер,seeded_auto
 desktopgames,потяги,потяги,seeded_auto
-desktopgames,пошук скарбу Видавець: Магеллан,пошук скарбу Видавець: Магеллан,seeded_auto
-desktopgames,пошук скарбів Видавець: Магеллан,пошук скарбів Видавець: Магеллан,seeded_auto
+desktopgames,пошук скарбу видавець: магеллан,пошук скарбу видавець: магеллан,seeded_auto
+desktopgames,пошук скарбів видавець: магеллан,пошук скарбів видавець: магеллан,seeded_auto
 desktopgames,поясни слово,поясни слово,seeded_auto
 desktopgames,поїзди,поїзди,seeded_auto
 desktopgames,правопис,правопис,seeded_auto
+desktopgames,прибульці,прибульці,seeded_auto
+desktopgames,привиди,привиди,seeded_auto
 desktopgames,пригода,пригода,seeded_auto
 desktopgames,пригоди,пригоди,seeded_auto
-desktopgames,пригоди Видавництво: Стиль Жизни,пригоди Видавництво: Стиль Жизни,seeded_auto
 desktopgames,пригоди в світі фантазій,пригоди в світі фантазій,seeded_auto
+desktopgames,пригоди видавництво: стиль жизни,пригоди видавництво: стиль жизни,seeded_auto
 desktopgames,пригодницька,пригодницька,seeded_auto
 desktopgames,пригодницька сімейна гра,пригодницька сімейна гра,seeded_auto
 desktopgames,природа,природа,seeded_auto
 desktopgames,приховані ролі,приховані ролі,seeded_auto
 desktopgames,про тварин,про тварин,seeded_auto
 desktopgames,програмована покрокова стратегія,програмована покрокова стратегія,seeded_auto
-desktopgames,продолжение игры «Azul»,продолжение игры «Azul»,seeded_auto
+desktopgames,продолжение игры «azul»,продолжение игры «azul»,seeded_auto
 desktopgames,прокладання маршрутів,прокладання маршрутів,seeded_auto
 desktopgames,промисловість,промисловість,seeded_auto
-desktopgames,промо до гри «Відьмак. Шлях призначення»,промо до гри «Відьмак. Шлях призначення»,seeded_auto
-desktopgames,промо-сценарій для настільної гри «Війна Персня: Друге Видання»,промо-сценарій для настільної гри «Війна Персня: Друге Видання»,seeded_auto
-desktopgames,промокарта для настільної гри «Орифлама: Полум'я інтриг»,промокарта для настільної гри «Орифлама: Полум'я інтриг»,seeded_auto
+desktopgames,промо до гри «відьмак. шлях призначення»,промо до гри «відьмак. шлях призначення»,seeded_auto
+desktopgames,промо-сценарій для настільної гри «війна персня: друге видання»,промо-сценарій для настільної гри «війна персня: друге видання»,seeded_auto
+desktopgames,промокарта для настільної гри «орифлама: полум'я інтриг»,промокарта для настільної гри «орифлама: полум'я інтриг»,seeded_auto
 desktopgames,проста,проста,seeded_auto
 desktopgames,проста карточна гра,проста карточна гра,seeded_auto
 desktopgames,проста кооперативна стратегія,проста кооперативна стратегія,seeded_auto
@@ -765,20 +719,23 @@ desktopgames,розміщення тайлів,розміщення тайлів
 desktopgames,розташування міплів,розташування міплів,seeded_auto
 desktopgames,розташування працівників,розташування працівників,seeded_auto
 desktopgames,розташування робітників,розташування робітників,seeded_auto
+desktopgames,розташування робітників (meeple placement),розташування робітників (meeple placement),seeded_auto
 desktopgames,рольова,рольова,seeded_auto
-desktopgames,рольова пригода для гри « Поклик Ктулху »,рольова пригода для гри « Поклик Ктулху »,seeded_auto
+desktopgames,рольова пригода для гри « поклик ктулху »,рольова пригода для гри « поклик ктулху »,seeded_auto
 desktopgames,рольові ігри,рольові ігри,seeded_auto
 desktopgames,романтика,романтика,seeded_auto
 desktopgames,романтична,романтична,seeded_auto
 desktopgames,романтичні,романтичні,seeded_auto
-desktopgames,самостійне доповнення до гри « Кругозірник »,самостійне доповнення до гри « Кругозірник »,seeded_auto
-desktopgames,самостійне доповнення до гри «Мегаполіс. Повне видання»,самостійне доповнення до гри «Мегаполіс. Повне видання»,seeded_auto
-desktopgames,самостійне доповнення до настільної рольової гри «Tales from the Loop»,самостійне доповнення до настільної рольової гри «Tales from the Loop»,seeded_auto
+desktopgames,саботер (saboteur),саботер (saboteur),seeded_auto
+desktopgames,самостійне доповнення до гри « кругозірник »,самостійне доповнення до гри « кругозірник »,seeded_auto
+desktopgames,самостійне доповнення до гри «мегаполіс. повне видання»,самостійне доповнення до гри «мегаполіс. повне видання»,seeded_auto
+desktopgames,самостійне доповнення до настільної рольової гри «tales from the loop»,самостійне доповнення до настільної рольової гри «tales from the loop»,seeded_auto
+desktopgames,самураї та ніндзя,самураї та ніндзя,seeded_auto
 desktopgames,середньовічна економічна стратегія на кубиках,середньовічна економічна стратегія на кубиках,seeded_auto
 desktopgames,середньовічна стратегія,середньовічна стратегія,seeded_auto
 desktopgames,середньовічна стратегія з мініатюрами,середньовічна стратегія з мініатюрами,seeded_auto
 desktopgames,середньовіччя,середньовіччя,seeded_auto
-desktopgames,серія ігор Thinkers,серія ігор Thinkers,seeded_auto
+desktopgames,серія ігор thinkers,серія ігор thinkers,seeded_auto
 desktopgames,силу,силу,seeded_auto
 desktopgames,скірміш-варгейм,скірміш-варгейм,seeded_auto
 desktopgames,слова,слова,seeded_auto
@@ -792,30 +749,34 @@ desktopgames,спадковість партій,спадковість парт
 desktopgames,спорт,спорт,seeded_auto
 desktopgames,спритність,спритність,seeded_auto
 desktopgames,ставки,ставки,seeded_auto
-desktopgames,стародавній Єгипет,стародавній Єгипет,seeded_auto
-desktopgames,стартовий набір для гри Necromunda у всесвіті Warhammer 40000,стартовий набір для гри Necromunda у всесвіті Warhammer 40000,seeded_auto
-desktopgames,стартовий набір для гри Warhammer Age of Sigmar,стартовий набір для гри Warhammer Age of Sigmar,seeded_auto
-desktopgames,стартовий набір для гри в Warhammer Age of Sigmar,стартовий набір для гри в Warhammer Age of Sigmar,seeded_auto
-desktopgames,стартовий набір для для Warhammer 40000,стартовий набір для для Warhammer 40000,seeded_auto
+desktopgames,стародавній єгипет,стародавній єгипет,seeded_auto
+desktopgames,стартовий набір для гри necromunda у всесвіті warhammer 40000,стартовий набір для гри necromunda у всесвіті warhammer 40000,seeded_auto
+desktopgames,стартовий набір для гри warhammer age of sigmar,стартовий набір для гри warhammer age of sigmar,seeded_auto
+desktopgames,стартовий набір для гри в warhammer age of sigmar,стартовий набір для гри в warhammer age of sigmar,seeded_auto
+desktopgames,стартовий набір для для warhammer 40000,стартовий набір для для warhammer 40000,seeded_auto
 desktopgames,статегія,статегія,seeded_auto
+desktopgames,стиль жизни,стиль жизни,seeded_auto
 desktopgames,сторітейлінг,сторітейлінг,seeded_auto
 desktopgames,сторітеллінг,сторітеллінг,seeded_auto
 desktopgames,сторітелінг,сторітелінг,seeded_auto
 desktopgames,стратегия,стратегия,seeded_auto
 desktopgames,стратегічна,стратегічна,seeded_auto
+desktopgames,стратегічна війна на просторах земель вестеросу,стратегічна війна на просторах земель вестеросу,seeded_auto
 desktopgames,стратегічна гра,стратегічна гра,seeded_auto
+desktopgames,стратегічні,стратегічні,seeded_auto
 desktopgames,стратегія,стратегія,seeded_auto
 desktopgames,стратегія в сетінгу античності,стратегія в сетінгу античності,seeded_auto
 desktopgames,стратегія з мініатюрами,стратегія з мініатюрами,seeded_auto
 desktopgames,стратегія на кубиках,стратегія на кубиках,seeded_auto
 desktopgames,стратегії,стратегії,seeded_auto
+desktopgames,супергерої,супергерої,seeded_auto
 desktopgames,сутичка,сутичка,seeded_auto
 desktopgames,східна,східна,seeded_auto
 desktopgames,сімейна,сімейна,seeded_auto
-desktopgames,сімейна Видавець: ORNER (Україна),сімейна Видавець: ORNER (Україна),seeded_auto
-desktopgames,сімейна Видавець: Стиль Жизни,сімейна Видавець: Стиль Жизни,seeded_auto
-desktopgames,сімейна Видавництво: Ігромаг (Україна),сімейна Видавництво: Ігромаг (Україна),seeded_auto
 desktopgames,сімейна абстрактна стратегія,сімейна абстрактна стратегія,seeded_auto
+desktopgames,сімейна видавець: orner (україна),сімейна видавець: orner (україна),seeded_auto
+desktopgames,сімейна видавець: стиль жизни,сімейна видавець: стиль жизни,seeded_auto
+desktopgames,сімейна видавництво: ігромаг (україна),сімейна видавництво: ігромаг (україна),seeded_auto
 desktopgames,сімейна воєнна стратегія,сімейна воєнна стратегія,seeded_auto
 desktopgames,сімейна гра,сімейна гра,seeded_auto
 desktopgames,сімейна економічна стратегія,сімейна економічна стратегія,seeded_auto
@@ -841,7 +802,8 @@ desktopgames,тематична стратегія,тематична страт
 desktopgames,тематичний варгейм,тематичний варгейм,seeded_auto
 desktopgames,тематичний журнал,тематичний журнал,seeded_auto
 desktopgames,торги для двох,торги для двох,seeded_auto
-desktopgames,торги та хабарництво) настільна карткова гра в сетінгу стародавнього Риму,торги та хабарництво) настільна карткова гра в сетінгу стародавнього Риму,seeded_auto
+desktopgames,торги та хабарництво) настільна карткова гра в сетінгу стародавнього риму,торги та хабарництво) настільна карткова гра в сетінгу стародавнього риму,seeded_auto
+desktopgames,торги і ще раз торги для двох,торги і ще раз торги для двох,seeded_auto
 desktopgames,торгова,торгова,seeded_auto
 desktopgames,торгівля,торгівля,seeded_auto
 desktopgames,транспорт,транспорт,seeded_auto
@@ -852,7 +814,7 @@ desktopgames,тренування пам’яті,тренування пам’
 desktopgames,увага,увага,seeded_auto
 desktopgames,увага та математика,увага та математика,seeded_auto
 desktopgames,увага та реакція,увага та реакція,seeded_auto
-desktopgames,управління ресурсами Видавництво: Space Cowboys (Франція),управління ресурсами Видавництво: Space Cowboys (Франція),seeded_auto
+desktopgames,управління ресурсами видавництво: space cowboys (франція),управління ресурсами видавництво: space cowboys (франція),seeded_auto
 desktopgames,файтинг,файтинг,seeded_auto
 desktopgames,фантазія,фантазія,seeded_auto
 desktopgames,фантастика,фантастика,seeded_auto
@@ -873,6 +835,7 @@ desktopgames,хорор,хорор,seeded_auto
 desktopgames,хоррор,хоррор,seeded_auto
 desktopgames,цар гори,цар гори,seeded_auto
 desktopgames,цивілізація,цивілізація,seeded_auto
+desktopgames,цікава гра для двох гравців,цікава гра для двох гравців,seeded_auto
 desktopgames,чарівна битва,чарівна битва,seeded_auto
 desktopgames,час,час,seeded_auto
 desktopgames,частки та дроби,частки та дроби,seeded_auto
@@ -887,7 +850,9 @@ desktopgames,швидкість мислення,швидкість мислен
 desktopgames,шпигуни та розвідники,шпигуни та розвідники,seeded_auto
 desktopgames,що розвиває уяву,що розвиває уяву,seeded_auto
 desktopgames,юмор,юмор,seeded_auto
+desktopgames,японія,японія,seeded_auto
 desktopgames,євгрогейм,євгрогейм,seeded_auto
+desktopgames,євро,євро,seeded_auto
 desktopgames,"єврогейм з механікою ""bag building""","єврогейм з механікою ""bag building""",seeded_auto
 desktopgames,ігри в слова,ігри в слова,seeded_auto
 desktopgames,ігри з завданнями,ігри з завданнями,seeded_auto
@@ -905,132 +870,132 @@ desktopgames,інтриги,інтриги,seeded_auto
 desktopgames,історична,історична,seeded_auto
 desktopgames,історична карткова гра,історична карткова гра,seeded_auto
 desktopgames,історія,історія,seeded_auto
-gameland,7 Чудес,7 Чудес,seeded_auto
-gameland,Catan (Колонізатори),Catan (Колонізатори),seeded_auto
-gameland,Dixit,Dixit,seeded_auto
-gameland,Dungeons & Dragons (DnD),Dungeons & Dragons (DnD),seeded_auto
-gameland,IQ ігри,IQ ігри,seeded_auto
-gameland,S.T.A.L.K.E.R. (Сталкер),S.T.A.L.K.E.R. (Сталкер),seeded_auto
-gameland,Small World,Small World,seeded_auto
-gameland,Ticket to Ride,Ticket to Ride,seeded_auto
-gameland,Unmatched,Unmatched,seeded_auto
-gameland,Євро,Євро,seeded_auto
-gameland,Інші компоненти,Інші компоненти,seeded_auto
-gameland,Історичні,Історичні,seeded_auto
-gameland,Абстрактні,Абстрактні,seeded_auto
-gameland,Азул,Азул,seeded_auto
-gameland,Актівіті,Актівіті,seeded_auto
-gameland,Амерітреш,Амерітреш,seeded_auto
-gameland,Античність,Античність,seeded_auto
-gameland,Бенг!,Бенг!,seeded_auto
-gameland,Битви,Битви,seeded_auto
-gameland,Блеф,Блеф,seeded_auto
-gameland,Будівельні,Будівельні,seeded_auto
-gameland,Варгейми,Варгейми,seeded_auto
-gameland,Вибухові кошенята,Вибухові кошенята,seeded_auto
-gameland,Виробництво,Виробництво,seeded_auto
-gameland,Володар перснів,Володар перснів,seeded_auto
-gameland,Відьмак,Відьмак,seeded_auto
-gameland,Вікторини,Вікторини,seeded_auto
-gameland,Гаррі Поттер,Гаррі Поттер,seeded_auto
-gameland,Гелловін,Гелловін,seeded_auto
-gameland,Гральні карти,Гральні карти,seeded_auto
-gameland,Гумор,Гумор,seeded_auto
-gameland,Детектив,Детектив,seeded_auto
-gameland,Дослідження,Дослідження,seeded_auto
-gameland,Дуельні,Дуельні,seeded_auto
-gameland,Дюна,Дюна,seeded_auto
-gameland,Економічні,Економічні,seeded_auto
-gameland,Еківокі,Еківокі,seeded_auto
-gameland,Еліас,Еліас,seeded_auto
-gameland,Еротичні,Еротичні,seeded_auto
-gameland,Жах Аркгема,Жах Аркгема,seeded_auto
-gameland,Жахи,Жахи,seeded_auto
-gameland,З мініатюрами,З мініатюрами,seeded_auto
-gameland,З сюжетом,З сюжетом,seeded_auto
-gameland,Змагальницькі,Змагальницькі,seeded_auto
-gameland,Зомбіцид,Зомбіцид,seeded_auto
-gameland,Зоряні Війни,Зоряні Війни,seeded_auto
-gameland,ККІ,ККІ,seeded_auto
-gameland,Каркасон,Каркасон,seeded_auto
-gameland,Карти конфлікту,Карти конфлікту,seeded_auto
-gameland,Карткові,Карткові,seeded_auto
-gameland,Квести,Квести,seeded_auto
-gameland,Класичні ігри,Класичні ігри,seeded_auto
-gameland,Кодові Імена,Кодові Імена,seeded_auto
-gameland,Комікси та книги,Комікси та книги,seeded_auto
-gameland,Кооперативна,Кооперативна,seeded_auto
-gameland,Крила,Крила,seeded_auto
-gameland,Логічні,Логічні,seeded_auto
-gameland,Манчкін,Манчкін,seeded_auto
-gameland,Мафія,Мафія,seeded_auto
-gameland,Мемо,Мемо,seeded_auto
-gameland,Монети,Монети,seeded_auto
-gameland,Монополія,Монополія,seeded_auto
-gameland,Міпли та токени,Міпли та токени,seeded_auto
-gameland,Містеріум,Містеріум,seeded_auto
-gameland,Міфологія,Міфологія,seeded_auto
-gameland,На асоціації,На асоціації,seeded_auto
-gameland,На подарунок,На подарунок,seeded_auto
-gameland,На подарунок дівчині,На подарунок дівчині,seeded_auto
-gameland,На подарунок хлопцю,На подарунок хлопцю,seeded_auto
-gameland,На спритність,На спритність,seeded_auto
-gameland,Нова історія (XVI - кінець XIX століття),Нова історія (XVI - кінець XIX століття),seeded_auto
-gameland,Новітня історія (XX-XXI століття),Новітня історія (XX-XXI століття),seeded_auto
-gameland,Острів котів,Острів котів,seeded_auto
-gameland,Пазли,Пазли,seeded_auto
-gameland,Пандемія,Пандемія,seeded_auto
-gameland,Передзамовлення,Передзамовлення,seeded_auto
-gameland,Подарункові сертифікати,Подарункові сертифікати,seeded_auto
-gameland,Покер,Покер,seeded_auto
-gameland,Пригоди,Пригоди,seeded_auto
-gameland,Промо матеріали,Промо матеріали,seeded_auto
-gameland,Прості,Прості,seeded_auto
-gameland,Рекомендуємо,Рекомендуємо,seeded_auto
-gameland,Розвиваючі,Розвиваючі,seeded_auto
-gameland,Розпродаж,Розпродаж,seeded_auto
-gameland,Рольові,Рольові,seeded_auto
-gameland,Середньовіччя,Середньовіччя,seeded_auto
-gameland,Соло,Соло,seeded_auto
-gameland,Степс,Степс,seeded_auto
-gameland,Стратегії,Стратегії,seeded_auto
-gameland,Сімейні,Сімейні,seeded_auto
-gameland,Творчі,Творчі,seeded_auto
-gameland,Тематика ігор,Тематика ігор,seeded_auto
-gameland,Тематичні,Тематичні,seeded_auto
-gameland,Тераформування Марса,Тераформування Марса,seeded_auto
-gameland,Українські автори,Українські автори,seeded_auto
-gameland,Українські локалізації,Українські локалізації,seeded_auto
-gameland,Уно (Uno),Уно (Uno),seeded_auto
-gameland,Фантастика,Фантастика,seeded_auto
-gameland,Фентезі,Фентезі,seeded_auto
-gameland,Фільми,Фільми,seeded_auto
-gameland,Хардкорні,Хардкорні,seeded_auto
-gameland,Цивілізація,Цивілізація,seeded_auto
-gameland,Швидкі,Швидкі,seeded_auto
+gameland,7 чудес,7 чудес,seeded_auto
+gameland,catan (колонізатори),catan (колонізатори),seeded_auto
+gameland,dixit,dixit,seeded_auto
+gameland,dungeons & dragons (dnd),dungeons & dragons (dnd),seeded_auto
+gameland,iq ігри,iq ігри,seeded_auto
+gameland,s.t.a.l.k.e.r. (сталкер),s.t.a.l.k.e.r. (сталкер),seeded_auto
+gameland,small world,small world,seeded_auto
+gameland,ticket to ride,ticket to ride,seeded_auto
+gameland,unmatched,unmatched,seeded_auto
+gameland,абстрактні,абстрактні,seeded_auto
+gameland,азул,азул,seeded_auto
+gameland,актівіті,актівіті,seeded_auto
+gameland,амерітреш,амерітреш,seeded_auto
+gameland,античність,античність,seeded_auto
+gameland,бенг!,бенг!,seeded_auto
+gameland,битви,битви,seeded_auto
+gameland,блеф,блеф,seeded_auto
+gameland,будівельні,будівельні,seeded_auto
+gameland,варгейми,варгейми,seeded_auto
+gameland,вибухові кошенята,вибухові кошенята,seeded_auto
+gameland,виробництво,виробництво,seeded_auto
+gameland,володар перснів,володар перснів,seeded_auto
+gameland,відьмак,відьмак,seeded_auto
+gameland,вікторини,вікторини,seeded_auto
+gameland,гаррі поттер,гаррі поттер,seeded_auto
+gameland,гелловін,гелловін,seeded_auto
+gameland,гральні карти,гральні карти,seeded_auto
+gameland,гумор,гумор,seeded_auto
+gameland,детектив,детектив,seeded_auto
+gameland,дослідження,дослідження,seeded_auto
+gameland,дуельні,дуельні,seeded_auto
+gameland,дюна,дюна,seeded_auto
+gameland,економічні,економічні,seeded_auto
+gameland,еківокі,еківокі,seeded_auto
+gameland,еліас,еліас,seeded_auto
+gameland,еротичні,еротичні,seeded_auto
+gameland,жах аркгема,жах аркгема,seeded_auto
+gameland,жахи,жахи,seeded_auto
+gameland,з мініатюрами,з мініатюрами,seeded_auto
+gameland,з сюжетом,з сюжетом,seeded_auto
+gameland,змагальницькі,змагальницькі,seeded_auto
+gameland,зомбіцид,зомбіцид,seeded_auto
+gameland,зоряні війни,зоряні війни,seeded_auto
+gameland,каркасон,каркасон,seeded_auto
+gameland,карти конфлікту,карти конфлікту,seeded_auto
+gameland,карткові,карткові,seeded_auto
+gameland,квести,квести,seeded_auto
+gameland,ккі,ккі,seeded_auto
+gameland,класичні ігри,класичні ігри,seeded_auto
 gameland,книги та відеоігри,книги та відеоігри,seeded_auto
-planeta,Halloween,Halloween,seeded_auto
-planeta,Євро,Євро,seeded_auto
-planeta,Ігри в асоціації,Ігри в асоціації,seeded_auto
-planeta,Ігри у слова,Ігри у слова,seeded_auto
-planeta,Ігри із зомбі,Ігри із зомбі,seeded_auto
-planeta,Ігри-головоломки,Ігри-головоломки,seeded_auto
-planeta,Алкогольні ігри,Алкогольні ігри,seeded_auto
-planeta,Вивчаємо англійську,Вивчаємо англійську,seeded_auto
-planeta,Вікторина,Вікторина,seeded_auto
-planeta,Гра-ходилка,Гра-ходилка,seeded_auto
-planeta,За грою / книгою / фільмом,За грою / книгою / фільмом,seeded_auto
-planeta,Карантин,Карантин,seeded_auto
-planeta,Карткові,Карткові,seeded_auto
-planeta,Квест,Квест,seeded_auto
-planeta,Кооперативна,Кооперативна,seeded_auto
-planeta,Любителям Японії,Любителям Японії,seeded_auto
-planeta,Малюємо,Малюємо,seeded_auto
-planeta,Меми,Меми,seeded_auto
-planeta,На блеф,На блеф,seeded_auto
-planeta,На швидкість та реакцію,На швидкість та реакцію,seeded_auto
-planeta,Навчальні,Навчальні,seeded_auto
-planeta,Показуємо,Показуємо,seeded_auto
-planeta,Пояснюємо,Пояснюємо,seeded_auto
-planeta,Сімейні,Сімейні,seeded_auto
-planeta,Тренуємо пам'ять,Тренуємо пам'ять,seeded_auto
+gameland,кодові імена,кодові імена,seeded_auto
+gameland,комікси та книги,комікси та книги,seeded_auto
+gameland,кооперативна,кооперативна,seeded_auto
+gameland,крила,крила,seeded_auto
+gameland,логічні,логічні,seeded_auto
+gameland,манчкін,манчкін,seeded_auto
+gameland,мафія,мафія,seeded_auto
+gameland,мемо,мемо,seeded_auto
+gameland,монети,монети,seeded_auto
+gameland,монополія,монополія,seeded_auto
+gameland,міпли та токени,міпли та токени,seeded_auto
+gameland,містеріум,містеріум,seeded_auto
+gameland,міфологія,міфологія,seeded_auto
+gameland,на асоціації,на асоціації,seeded_auto
+gameland,на подарунок,на подарунок,seeded_auto
+gameland,на подарунок дівчині,на подарунок дівчині,seeded_auto
+gameland,на подарунок хлопцю,на подарунок хлопцю,seeded_auto
+gameland,на спритність,на спритність,seeded_auto
+gameland,нова історія (xvi - кінець xix століття),нова історія (xvi - кінець xix століття),seeded_auto
+gameland,новітня історія (xx-xxi століття),новітня історія (xx-xxi століття),seeded_auto
+gameland,острів котів,острів котів,seeded_auto
+gameland,пазли,пазли,seeded_auto
+gameland,пандемія,пандемія,seeded_auto
+gameland,передзамовлення,передзамовлення,seeded_auto
+gameland,подарункові сертифікати,подарункові сертифікати,seeded_auto
+gameland,покер,покер,seeded_auto
+gameland,пригоди,пригоди,seeded_auto
+gameland,промо матеріали,промо матеріали,seeded_auto
+gameland,прості,прості,seeded_auto
+gameland,рекомендуємо,рекомендуємо,seeded_auto
+gameland,розвиваючі,розвиваючі,seeded_auto
+gameland,розпродаж,розпродаж,seeded_auto
+gameland,рольові,рольові,seeded_auto
+gameland,середньовіччя,середньовіччя,seeded_auto
+gameland,соло,соло,seeded_auto
+gameland,степс,степс,seeded_auto
+gameland,стратегії,стратегії,seeded_auto
+gameland,сімейні,сімейні,seeded_auto
+gameland,творчі,творчі,seeded_auto
+gameland,тематика ігор,тематика ігор,seeded_auto
+gameland,тематичні,тематичні,seeded_auto
+gameland,тераформування марса,тераформування марса,seeded_auto
+gameland,українські автори,українські автори,seeded_auto
+gameland,українські локалізації,українські локалізації,seeded_auto
+gameland,уно (uno),уно (uno),seeded_auto
+gameland,фантастика,фантастика,seeded_auto
+gameland,фентезі,фентезі,seeded_auto
+gameland,фільми,фільми,seeded_auto
+gameland,хардкорні,хардкорні,seeded_auto
+gameland,цивілізація,цивілізація,seeded_auto
+gameland,швидкі,швидкі,seeded_auto
+gameland,євро,євро,seeded_auto
+gameland,інші компоненти,інші компоненти,seeded_auto
+gameland,історичні,історичні,seeded_auto
+planeta,halloween,halloween,seeded_auto
+planeta,алкогольні ігри,алкогольні ігри,seeded_auto
+planeta,вивчаємо англійську,вивчаємо англійську,seeded_auto
+planeta,вікторина,вікторина,seeded_auto
+planeta,гра-ходилка,гра-ходилка,seeded_auto
+planeta,за грою / книгою / фільмом,за грою / книгою / фільмом,seeded_auto
+planeta,карантин,карантин,seeded_auto
+planeta,карткові,карткові,seeded_auto
+planeta,квест,квест,seeded_auto
+planeta,кооперативна,кооперативна,seeded_auto
+planeta,любителям японії,любителям японії,seeded_auto
+planeta,малюємо,малюємо,seeded_auto
+planeta,меми,меми,seeded_auto
+planeta,на блеф,на блеф,seeded_auto
+planeta,на швидкість та реакцію,на швидкість та реакцію,seeded_auto
+planeta,навчальні,навчальні,seeded_auto
+planeta,показуємо,показуємо,seeded_auto
+planeta,пояснюємо,пояснюємо,seeded_auto
+planeta,сімейні,сімейні,seeded_auto
+planeta,тренуємо пам'ять,тренуємо пам'ять,seeded_auto
+planeta,євро,євро,seeded_auto
+planeta,ігри в асоціації,ігри в асоціації,seeded_auto
+planeta,ігри у слова,ігри у слова,seeded_auto
+planeta,ігри із зомбі,ігри із зомбі,seeded_auto
+planeta,ігри-головоломки,ігри-головоломки,seeded_auto

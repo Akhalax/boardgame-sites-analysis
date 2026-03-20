@@ -20,7 +20,7 @@ def _normalize_key(value: str) -> str:
 
 def _seed_normalized_value(value: str) -> str:
     normalized = _normalize_key(value)
-    return AUTO_TRANSLATIONS.get(normalized, value.strip())
+    return AUTO_TRANSLATIONS.get(normalized, normalized)
 
 
 def is_candidate_label(site: str, label: RawLabel) -> bool:
@@ -78,6 +78,8 @@ def merge_mapping(existing: list[dict[str, str]], seeded: list[dict[str, str]]) 
     seeded_lookup = {(row['site'], row['raw_label']): row for row in seeded}
     for row in existing:
         key = (row['site'], row['raw_label'])
+        normalized = _seed_normalized_value(row.get('normalized_class_uk', '')) if row.get('normalized_class_uk') else ''
+        row = {**row, 'normalized_class_uk': normalized}
         if key in seeded_lookup:
             seeded_lookup[key] = row
         elif row.get('mapping_status') and row.get('mapping_status') != 'seeded_auto':
@@ -104,7 +106,7 @@ def apply_mapping(detail_records: list[DetailRecord], mapping_rows: list[dict[st
         for label in record.labels_class_candidates:
             row = mapping.get((record.site, label))
             if row and row.get('normalized_class_uk'):
-                classes.append(row['normalized_class_uk'])
+                classes.append(_seed_normalized_value(row['normalized_class_uk']))
             else:
                 unmapped.append({'site': record.site, 'raw_label': label})
         payload = record.to_dict()
