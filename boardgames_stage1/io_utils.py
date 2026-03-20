@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import csv
 import json
+import shutil
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Iterable
 
@@ -10,8 +12,20 @@ def ensure_parent(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
 
 
+def create_backup(path: Path) -> Path | None:
+    if not path.exists() or path.stat().st_size == 0:
+        return None
+    backup_dir = path.parent / 'backups'
+    backup_dir.mkdir(parents=True, exist_ok=True)
+    timestamp = datetime.now(UTC).strftime('%Y%m%dT%H%M%S%fZ')
+    backup_path = backup_dir / f'{path.name}.{timestamp}.bak'
+    shutil.copy2(path, backup_path)
+    return backup_path
+
+
 def reset_jsonl(path: Path) -> None:
     ensure_parent(path)
+    create_backup(path)
     path.write_text('', encoding='utf-8')
 
 
@@ -24,6 +38,7 @@ def append_jsonl(path: Path, rows: Iterable[dict]) -> None:
 
 def write_jsonl(path: Path, rows: Iterable[dict]) -> None:
     ensure_parent(path)
+    create_backup(path)
     with path.open('w', encoding='utf-8') as handle:
         for row in rows:
             handle.write(json.dumps(row, ensure_ascii=False) + '\n')
@@ -45,6 +60,7 @@ def sort_jsonl_in_place(path: Path, sort_key) -> list[dict]:
 
 def write_csv(path: Path, rows: Iterable[dict], fieldnames: list[str]) -> None:
     ensure_parent(path)
+    create_backup(path)
     with path.open('w', encoding='utf-8', newline='') as handle:
         writer = csv.DictWriter(handle, fieldnames=fieldnames)
         writer.writeheader()

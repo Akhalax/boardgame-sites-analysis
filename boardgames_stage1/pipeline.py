@@ -45,6 +45,21 @@ def _flush_batch(path: Path, batch: list[dict], total_written: int, label: str) 
     return total_written
 
 
+def _dedupe_rows(rows: list[dict], key_func) -> list[dict]:
+    deduped: dict[tuple, dict] = {}
+    for row in rows:
+        deduped[key_func(row)] = row
+    return list(deduped.values())
+
+
+def _finalize_jsonl(path: Path, sort_key, dedupe_key) -> list[dict]:
+    rows = read_jsonl(path)
+    rows = _dedupe_rows(rows, dedupe_key)
+    rows.sort(key=sort_key)
+    write_jsonl(path, rows)
+    return rows
+
+
 def crawl_listings(site: str = 'all', output_path: Path = DEFAULT_LISTINGS_PATH) -> list[dict]:
     reset_jsonl(output_path)
     seen = set()
@@ -61,7 +76,7 @@ def crawl_listings(site: str = 'all', output_path: Path = DEFAULT_LISTINGS_PATH)
             if len(batch) >= BATCH_SIZE:
                 total_written = _flush_batch(output_path, batch, total_written, 'crawl-listings')
     total_written = _flush_batch(output_path, batch, total_written, 'crawl-listings')
-    return sort_jsonl_in_place(output_path, lambda row: (row['site'], row['game_name']))
+    return _finalize_jsonl(output_path, lambda row: (row['site'], row['game_name']), lambda row: (row['site'], row['game_url']))
 
 
 def crawl_details(site: str = 'all', listings_path: Path = DEFAULT_LISTINGS_PATH, output_path: Path = DEFAULT_DETAILS_PATH) -> list[dict]:
@@ -88,7 +103,7 @@ def crawl_details(site: str = 'all', listings_path: Path = DEFAULT_LISTINGS_PATH
     total_written = _flush_batch(output_path, batch, total_written, 'crawl-details')
     if failed:
         LOGGER.warning('crawl-details finished with %s skipped pages', failed)
-    return sort_jsonl_in_place(output_path, lambda row: (row['site'], row['game_name']))
+    return _finalize_jsonl(output_path, lambda row: (row['site'], row['game_name']), lambda row: (row['site'], row['game_url']))
 
 
 def build_taxonomy(details_path: Path = DEFAULT_DETAILS_PATH, mapping_path: Path = DEFAULT_MAPPING_PATH, taxonomy_path: Path = DEFAULT_TAXONOMY_PATH, unmapped_path: Path = DEFAULT_UNMAPPED_PATH) -> list[dict]:
