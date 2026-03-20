@@ -42,6 +42,22 @@ def test_seed_mapping_rows():
     assert {row['normalized_class_uk'] for row in rows} == {'амерітреш', 'кооперативна'}
 
 
+def test_semantic_normalization_merges_synonyms_and_variants():
+    detail = DetailRecord(
+        site='desktopgames',
+        game_name='franchise case',
+        game_url='https://example.invalid/franchise',
+        description_raw='desc',
+        labels_raw=[
+            RawLabel(group='За тематикою', value='Зоряні Війни'),
+            RawLabel(group='За тематикою', value='Star Wars'),
+            RawLabel(group='За тематикою', value='D&D'),
+            RawLabel(group='За тематикою', value='Dungeons & Dragons (DnD)'),
+        ],
+    )
+    assert extract_candidates(detail) == ['star wars', 'dungeons & dragons']
+
+
 def test_merge_mapping_prunes_stale_seeded_rows_but_keeps_manual_and_lowercases():
     existing = [
         {'site': 'desktopgames', 'raw_label': 'Старий шум', 'normalized_class_uk': 'Старий шум', 'mapping_status': 'seeded_auto'},

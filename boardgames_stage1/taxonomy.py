@@ -3,11 +3,18 @@ from __future__ import annotations
 import re
 from collections import OrderedDict
 
-from .config import ALLOWED_CLASS_GROUPS, AUTO_TRANSLATIONS, VALUE_BLACKLIST, VALUE_PREFIX_BLACKLIST
+from .config import (
+    ALLOWED_CLASS_GROUPS,
+    AUTO_TRANSLATIONS,
+    NORMALIZED_VALUE_ALIASES,
+    NORMALIZED_VALUE_SUBSTRING_RULES,
+    VALUE_BLACKLIST,
+    VALUE_PREFIX_BLACKLIST,
+)
 from .io_utils import read_csv, write_csv
 from .models import DetailRecord, RawLabel
 
-NUMERIC_VALUE_RE = re.compile(r'^(\d+\+?|\d+\s*[-–]\s*\d+|\d+\s*хв\.?|\d+\s*рок(ів|и)?|від\s+\d+\s+до\s+\d+\s+гравців)$', re.IGNORECASE)
+NUMERIC_VALUE_RE = re.compile(r'^(\d+\+?|\d+\s*[-–]\s*\d+|\d+\s*хв\.?|\d+\s*мин(ут)?|від\s+\d+\s+до\s+\d+\s+гравців)$', re.IGNORECASE)
 AGE_VALUE_RE = re.compile(r'^\d+\s*[-–]\s*\d+\s*рок', re.IGNORECASE)
 LATIN_HEAVY_RE = re.compile(r'[A-Za-z]{4,}')
 PUBLISHER_HINT_RE = re.compile(r'(games|studio|studios|edition|publishing|llc|ltd|inc|gmbh)', re.IGNORECASE)
@@ -19,8 +26,14 @@ def _normalize_key(value: str) -> str:
 
 
 def _seed_normalized_value(value: str) -> str:
-    normalized = _normalize_key(value)
-    return AUTO_TRANSLATIONS.get(normalized, normalized)
+    normalized = AUTO_TRANSLATIONS.get(_normalize_key(value), _normalize_key(value))
+    normalized = NORMALIZED_VALUE_ALIASES.get(normalized, normalized)
+
+    for needles, target in NORMALIZED_VALUE_SUBSTRING_RULES:
+        if any(needle in normalized for needle in needles):
+            return target
+
+    return normalized
 
 
 def is_candidate_label(site: str, label: RawLabel) -> bool:
