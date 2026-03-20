@@ -3,18 +3,18 @@ from __future__ import annotations
 from pathlib import Path
 
 from boardgames_stage1.analysis import compute_statistics
-from boardgames_stage1.io_utils import append_jsonl, create_backup, read_jsonl, reset_jsonl, sort_jsonl_in_place, write_csv
+from boardgames_stage1.io_utils import append_jsonl, create_backup, read_jsonl, reset_jsonl, sort_jsonl_in_place, write_csv, write_jsonl
 from boardgames_stage1.pipeline import _dedupe_rows
 
 
 def test_analysis_statistics_smoke():
     records = [
-        {'normalized_classes': ['Євро', 'Для новачків']},
-        {'normalized_classes': ['Євро']},
-        {'normalized_classes': ['Кооперативна']},
+        {'normalized_classes': ['євро', 'для компанії']},
+        {'normalized_classes': ['євро']},
+        {'normalized_classes': ['кооперативна']},
     ]
     frequency_rows, co_rows, npmi_rows = compute_statistics(records)
-    assert frequency_rows[0]['normalized_class_uk'] in {'Для новачків', 'Євро', 'Кооперативна'}
+    assert frequency_rows[0]['normalized_class_uk'] in {'для компанії', 'євро', 'кооперативна'}
     assert co_rows[0][0] == 'normalized_class_uk'
     assert npmi_rows[0][0] == 'normalized_class_uk'
     assert len(co_rows) == len(npmi_rows)
@@ -64,9 +64,26 @@ def test_reset_jsonl_creates_backup(tmp_path: Path):
     assert path.read_text(encoding='utf-8') == ''
 
 
-def test_write_csv_creates_backup(tmp_path: Path):
+def test_write_csv_creates_backup_on_change(tmp_path: Path):
     path = tmp_path / 'taxonomy.csv'
     path.write_text('old,data\n', encoding='utf-8')
     write_csv(path, [{'site': 'gameland', 'raw_label': 'X'}], ['site', 'raw_label'])
     backups = list((tmp_path / 'backups').glob('taxonomy.csv.*.bak'))
     assert len(backups) == 1
+
+
+def test_write_csv_skips_backup_when_content_is_unchanged(tmp_path: Path):
+    path = tmp_path / 'taxonomy.csv'
+    write_csv(path, [{'site': 'gameland', 'raw_label': 'X'}], ['site', 'raw_label'])
+    write_csv(path, [{'site': 'gameland', 'raw_label': 'X'}], ['site', 'raw_label'])
+    backups = list((tmp_path / 'backups').glob('taxonomy.csv.*.bak'))
+    assert backups == []
+
+
+def test_write_jsonl_skips_backup_when_content_is_unchanged(tmp_path: Path):
+    path = tmp_path / 'records.jsonl'
+    rows = [{'site': 'gameland', 'game_name': 'Bomb Busters'}]
+    write_jsonl(path, rows)
+    write_jsonl(path, rows)
+    backups = list((tmp_path / 'backups').glob('records.jsonl.*.bak'))
+    assert backups == []

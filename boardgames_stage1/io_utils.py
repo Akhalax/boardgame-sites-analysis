@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import io
 import json
 import shutil
 from datetime import UTC, datetime
@@ -36,12 +37,33 @@ def append_jsonl(path: Path, rows: Iterable[dict]) -> None:
             handle.write(json.dumps(row, ensure_ascii=False) + '\n')
 
 
-def write_jsonl(path: Path, rows: Iterable[dict]) -> None:
+def _jsonl_text(rows: Iterable[dict]) -> str:
+    return ''.join(json.dumps(row, ensure_ascii=False) + '\n' for row in rows)
+
+
+def _csv_text(rows: Iterable[dict], fieldnames: list[str]) -> str:
+    buffer = io.StringIO(newline='')
+    writer = csv.DictWriter(buffer, fieldnames=fieldnames)
+    writer.writeheader()
+    for row in rows:
+        writer.writerow(row)
+    return buffer.getvalue()
+
+
+def _write_text_if_changed(path: Path, content: str) -> bool:
     ensure_parent(path)
-    create_backup(path)
-    with path.open('w', encoding='utf-8') as handle:
-        for row in rows:
-            handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+    if path.exists():
+        with path.open('r', encoding='utf-8', newline='') as handle:
+            current = handle.read()
+        if current == content:
+            return False
+        create_backup(path)
+    path.write_text(content, encoding='utf-8', newline='')
+    return True
+
+
+def write_jsonl(path: Path, rows: Iterable[dict]) -> None:
+    _write_text_if_changed(path, _jsonl_text(rows))
 
 
 def read_jsonl(path: Path) -> list[dict]:
@@ -59,13 +81,7 @@ def sort_jsonl_in_place(path: Path, sort_key) -> list[dict]:
 
 
 def write_csv(path: Path, rows: Iterable[dict], fieldnames: list[str]) -> None:
-    ensure_parent(path)
-    create_backup(path)
-    with path.open('w', encoding='utf-8', newline='') as handle:
-        writer = csv.DictWriter(handle, fieldnames=fieldnames)
-        writer.writeheader()
-        for row in rows:
-            writer.writerow(row)
+    _write_text_if_changed(path, _csv_text(rows, fieldnames))
 
 
 def read_csv(path: Path) -> list[dict[str, str]]:
