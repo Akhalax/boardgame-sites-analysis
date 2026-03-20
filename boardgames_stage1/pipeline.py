@@ -21,7 +21,7 @@ from .config import (
     DEFAULT_UNMAPPED_PATH,
 )
 from .http import FetchError
-from .io_utils import append_jsonl, read_jsonl, reset_jsonl, sort_jsonl_in_place, write_csv, write_jsonl
+from .io_utils import append_jsonl, read_jsonl, reset_jsonl, write_csv, write_jsonl
 from .scrapers import SCRAPER_REGISTRY
 from .taxonomy import apply_mapping, extract_candidates, merge_mapping, seed_mapping_rows, write_mapping
 
@@ -116,13 +116,12 @@ def build_taxonomy(details_path: Path = DEFAULT_DETAILS_PATH, mapping_path: Path
             game_url=row['game_url'],
             description_raw=row.get('description_raw', ''),
             labels_raw=[RawLabel(**label) for label in row.get('labels_raw', [])],
-            labels_class_candidates=row.get('labels_class_candidates', []),
+            labels_class_candidates=[],
             exclusion_flag=row.get('exclusion_flag', False),
             exclusion_reason=row.get('exclusion_reason', ''),
             metadata=row.get('metadata', {}),
         )
-        if not detail.labels_class_candidates:
-            detail.labels_class_candidates = extract_candidates(detail)
+        detail.labels_class_candidates = extract_candidates(detail)
         detail_rows.append(detail)
     seeded = seed_mapping_rows(detail_rows)
     existing = []

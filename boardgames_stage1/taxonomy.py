@@ -8,6 +8,10 @@ from .io_utils import read_csv, write_csv
 from .models import DetailRecord, RawLabel
 
 NUMERIC_VALUE_RE = re.compile(r'^(\d+\+?|\d+\s*[-–]\s*\d+|\d+\s*хв\.?|\d+\s*рок(ів|и)?|від\s+\d+\s+до\s+\d+\s+гравців)$', re.IGNORECASE)
+AGE_VALUE_RE = re.compile(r'^\d+\s*[-–]\s*\d+\s*рок', re.IGNORECASE)
+LATIN_HEAVY_RE = re.compile(r'[A-Za-z]{4,}')
+PUBLISHER_HINT_RE = re.compile(r'(games|studio|studios|edition|publishing|llc|ltd|inc|gmbh)', re.IGNORECASE)
+SERIES_QUOTE_RE = re.compile(r'^["«].+["»]$')
 
 
 def _normalize_key(value: str) -> str:
@@ -27,11 +31,15 @@ def is_candidate_label(site: str, label: RawLabel) -> bool:
         return False
     if value in VALUE_BLACKLIST:
         return False
-    if NUMERIC_VALUE_RE.match(value):
+    if NUMERIC_VALUE_RE.match(value) or AGE_VALUE_RE.match(value):
         return False
     if len(value) > 80:
         return False
     if any(value.startswith(prefix) for prefix in VALUE_PREFIX_BLACKLIST):
+        return False
+    if SERIES_QUOTE_RE.match(label.value.strip()):
+        return False
+    if LATIN_HEAVY_RE.search(label.value) and PUBLISHER_HINT_RE.search(label.value):
         return False
     return True
 
@@ -67,10 +75,14 @@ def seed_mapping_rows(detail_records: list[DetailRecord]) -> list[dict[str, str]
 
 
 def merge_mapping(existing: list[dict[str, str]], seeded: list[dict[str, str]]) -> list[dict[str, str]]:
-    lookup = {(row['site'], row['raw_label']): row for row in existing}
-    for row in seeded:
-        lookup.setdefault((row['site'], row['raw_label']), row)
-    merged = list(lookup.values())
+    seeded_lookup = {(row['site'], row['raw_label']): row for row in seeded}
+    for row in existing:
+        key = (row['site'], row['raw_label'])
+        if key in seeded_lookup:
+            seeded_lookup[key] = row
+        elif row.get('mapping_status') and row.get('mapping_status') != 'seeded_auto':
+            seeded_lookup[key] = row
+    merged = list(seeded_lookup.values())
     merged.sort(key=lambda row: (row['site'], row['raw_label']))
     return merged
 
