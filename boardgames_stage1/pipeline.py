@@ -20,14 +20,15 @@ from .config import (
     DEFAULT_NPMI_PNG,
     DEFAULT_TAXONOMY_PATH,
     DEFAULT_UNMAPPED_PATH,
+    TAXONOMY_ENABLED_SITES,
 )
 from .http import FetchError
 from .io_utils import append_jsonl, read_jsonl, reset_jsonl, write_csv, write_jsonl
 from .scrapers import SCRAPER_REGISTRY
 from .taxonomy import (
-    MAPPING_FIELDS,
     apply_mapping,
     extract_candidates,
+    load_mapping,
     merge_mapping,
     merge_mechanic_mapping,
     seed_mapping_rows,
@@ -125,6 +126,8 @@ def build_taxonomy(
     mechanics_mapping_path: Path = DEFAULT_MECHANICS_MAPPING_PATH,
 ) -> list[dict]:
     from .models import DetailRecord, RawLabel
+
+    taxonomy_enabled_sites = set(TAXONOMY_ENABLED_SITES)
     detail_rows = []
     for row in read_jsonl(details_path):
         detail = DetailRecord(
@@ -142,16 +145,15 @@ def build_taxonomy(
         )
         detail.labels_class_candidates = extract_candidates(detail)
         detail_rows.append(detail)
-    seeded = seed_mapping_rows(detail_rows)
-    existing = []
-    if mapping_path.exists():
-        import csv
-        with mapping_path.open('r', encoding='utf-8', newline='') as handle:
-            existing = list(csv.DictReader(handle))
-    merged = merge_mapping(existing, seeded)
-    write_mapping(mapping_path, merged)
 
-    seeded_mechanics = seed_mechanic_rows(detail_rows)
+    # Keep scrapers and detail records for all sites, but build the unified taxonomy
+    # only from the currently enabled taxonomy sources.
+    taxonomy_rows = [detail for detail in detail_rows if detail.site in taxonomy_enabled_sites]
+    seeded = seed_mapping_rows(taxonomy_rows)
+    existing = load_mapping(mapping_path) if mapping_path.exists() else []
+    merged = merge_mapping(existing, seeded)
+
+    seeded_mechanics = seed_mechanic_rows(taxonomy_rows)
     existing_mechanics = []
     if mechanics_mapping_path.exists():
         import csv
@@ -161,7 +163,7 @@ def build_taxonomy(
     write_mechanic_mapping(mechanics_mapping_path, merged_mechanics)
 
     enriched, unmapped = apply_mapping(detail_rows, merged, merged_mechanics)
-    write_csv(taxonomy_path, merged, MAPPING_FIELDS)
+    write_mapping(taxonomy_path, merged)
     write_csv(unmapped_path, unmapped, ['site', 'raw_group', 'raw_label'])
     write_jsonl(details_path, enriched)
     return enriched

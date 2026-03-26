@@ -29,6 +29,7 @@ REQUEST_DELAY_SECONDS = 0.2
 MAX_RETRIES = 3
 
 SITE_ORDER = ('planeta', 'desktopgames', 'gameland')
+TAXONOMY_ENABLED_SITES = ('desktopgames', 'gameland')
 SITE_CATALOG_URLS = {
     'planeta': 'https://planeta-igr.com/ua/katalog/nastolnie-igri/',
     'desktopgames': 'https://desktopgames.com.ua/ua/catalog/boardgames/',
@@ -56,6 +57,8 @@ EXPANSION_KEYWORDS = (
 )
 
 ALLOWED_CLASS_GROUPS = {
+    # Kept for scraper/test coverage and future re-enable, but currently disabled in taxonomy
+    # by TAXONOMY_ENABLED_SITES.
     'planeta': {'тип гри'},
     'desktopgames': {'тип', 'режим гри', 'стратегії', 'за тематикою', 'розмови', 'карткові ігри'},
     'gameland': {'розділ', 'додаткові розділи'},

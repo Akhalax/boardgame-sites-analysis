@@ -135,7 +135,9 @@ $env:TEMP = (Resolve-Path .tmp)
 
 ## Editing Mapping
 
-`config/class_mapping.csv` is a persistent mapping file. `build-taxonomy` reuses existing rows, appends new raw labels, and writes the merged result back to the same file.
+`config/class_mapping.csv` is now a manual-overrides-only file. It should contain only hand-maintained exceptions such as `mapped_manual`, `filtered_noise`, or `contextual_manual` rows. `build-taxonomy` reads this file, applies it on top of generated rows, and writes the full generated snapshot only to `data/processed/taxonomy.csv`.
+
+`planeta` remains supported in the scraper layer and in parser tests, but it is temporarily disabled in taxonomy by default. The unified taxonomy currently uses only `desktopgames` and `gameland`.
 
 `canonical_label` is now whitelist-based. Only the compact unified classes below are allowed:
 
@@ -146,12 +148,12 @@ Practical cheat sheet for manual edits:
 
 - Treat `site + raw_group + raw_label` as the identity of the raw label. Do not change these columns unless you are fixing a real parsing mistake.
 - For a normal manual mapping, set `canonical_label` to one of the whitelist values above, keep `canonical_type=class`, set `mapping_status=mapped_manual`, and set `mapped_by=manual`.
-- If the raw label should not participate in the unified taxonomy, set `is_game_class_candidate=false`, leave `canonical_label` and `canonical_type` empty, and use `mapping_status=filtered_noise` or `mapping_status=not_class`.
+- If the raw label should not participate in the unified taxonomy, set `is_game_class_candidate=false`, leave `canonical_label` and `canonical_type` empty, and use `mapping_status=filtered_noise`.
 - If one raw label should map to several unified classes, keep the same `site + raw_group + raw_label` and add multiple rows with different `canonical_label` values.
-- If a manual `canonical_label` is outside the whitelist, the next `build-taxonomy` run will downgrade it to `needs_review` or drop it as `filtered_noise`.
+- If a manual `canonical_label` is outside the whitelist, the next `build-taxonomy` run will fail fast so the override can be corrected explicitly.
 - Use `mapping_note` to explain non-obvious decisions, especially when a narrow raw tag is being raised to a broader canonical class.
 - Use `confidence` only as a debugging hint. Higher values mean the mapping is more direct or more certain; it is not a statistical score.
-- After manual edits, rerun `build-taxonomy` and check `data/processed/taxonomy_unmapped.csv` plus the updated `data/raw/details.jsonl`.
+- After manual edits, rerun `build-taxonomy` and check `data/processed/taxonomy.csv`, `data/processed/taxonomy_unmapped.csv`, and the updated `data/raw/details.jsonl`.
 
 Examples:
 
@@ -170,7 +172,7 @@ The program is organized as a file-based ETL pipeline with separate layers for s
 - `boardgames_stage1/scrapers/` contains one adapter per site (`planeta`, `desktopgames`, `gameland`) behind a shared interface, so site-specific HTML parsing is isolated.
 - `boardgames_stage1/http.py` provides shared HTTP clients, including the special cookie-based challenge handling needed for `gameland.com.ua`.
 - `boardgames_stage1/models.py` defines the core data contracts: listing records, detail records, raw labels, and canonical records.
-- `boardgames_stage1/taxonomy.py` converts raw site labels into class candidates, seeds the richer mapping table, extracts `gameland` mechanics, and applies normalized classes/mechanics.
+- `boardgames_stage1/taxonomy.py` converts raw site labels into class candidates, generates the unified taxonomy snapshot, applies manual class overrides, extracts `gameland` mechanics, and applies normalized classes/mechanics.
 - `boardgames_stage1/config.py` contains editable taxonomy rules, allowed label groups, blacklists, direct translations, and semantic normalization aliases/substrings.
 - `boardgames_stage1/canonical.py` deduplicates the same game across multiple sites by normalizing titles and applying optional alias overrides.
 - `boardgames_stage1/analysis.py` computes frequency tables, co-occurrence matrices, NPMI matrices, and chart outputs from the canonical dataset.
@@ -182,7 +184,7 @@ The program is organized as a file-based ETL pipeline with separate layers for s
 
 1. `crawl-listings` writes raw catalog entries to `data/raw/listings.jsonl`.
 2. `crawl-details` reads those entries, fetches product pages, and writes enriched records to `data/raw/details.jsonl`.
-3. `build-taxonomy` recomputes class candidates from `labels_raw`, updates the class mapping CSV, rebuilds `config/gameland_mechanics_mapping.csv`, and appends `normalized_classes` plus `normalized_mechanics` to the detail records.
+3. `build-taxonomy` recomputes class candidates from `labels_raw`, generates `data/processed/taxonomy.csv`, applies overrides from `config/class_mapping.csv`, rebuilds `config/gameland_mechanics_mapping.csv`, and appends `normalized_classes` plus `normalized_mechanics` to the detail records.
 4. `build-canonical` groups duplicate games from different sites into a canonical game-level dataset.
 5. `analyze-classes` generates the final CSV and PNG artifacts under `data/analysis/`.
 

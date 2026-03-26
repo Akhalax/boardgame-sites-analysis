@@ -14,6 +14,7 @@ from .config import (
     MECHANIC_SUBSTRING_RULES,
     NORMALIZED_VALUE_ALIASES,
     NORMALIZED_VALUE_SUBSTRING_RULES,
+    TAXONOMY_ENABLED_SITES,
     VALUE_BLACKLIST,
     VALUE_CONTAINS_BLACKLIST,
     VALUE_PREFIX_BLACKLIST,
@@ -27,6 +28,8 @@ LATIN_HEAVY_RE = re.compile(r'[A-Za-z]{4,}')
 PUBLISHER_HINT_RE = re.compile(r'(games|studio|studios|edition|publishing|llc|ltd|inc|gmbh)', re.IGNORECASE)
 SERIES_QUOTE_RE = re.compile(r'^["«].+["»]$')
 CANONICAL_CLASS_SET = set(CANONICAL_CLASS_WHITELIST)
+TAXONOMY_ENABLED_SITE_SET = set(TAXONOMY_ENABLED_SITES)
+MANUAL_MAPPING_STATUSES = {'mapped_manual', 'filtered_noise', 'contextual_manual'}
 
 MAPPING_FIELDS = [
     'site',
@@ -47,23 +50,6 @@ MECHANIC_FIELDS = ['raw_mechanic', 'normalized_mechanic', 'mapping_status', 'map
 
 def _normalize_key(value: str) -> str:
     return ' '.join(value.lower().replace('\xa0', ' ').split())
-
-
-def _normalize_bool_text(value: str | bool | None) -> str:
-    if isinstance(value, bool):
-        return 'true' if value else 'false'
-    normalized = _normalize_key(value or '')
-    return 'true' if normalized in {'true', '1', 'yes', 'y', 'так'} else 'false'
-
-
-def _normalize_confidence(value: str | float | int | None, default: str = '') -> str:
-    if value in (None, ''):
-        return default
-    try:
-        number = float(value)
-    except (TypeError, ValueError):
-        return default
-    return f'{number:.2f}'
 
 
 def _seed_normalized_value(value: str) -> str:
@@ -92,6 +78,8 @@ def _mechanic_groups_union() -> set[str]:
 
 
 def _class_status(site: str, label: RawLabel) -> str:
+    if site not in TAXONOMY_ENABLED_SITE_SET:
+        return 'not_class'
     group = _normalize_key(label.group)
     value = _seed_normalized_value(label.value)
     allowed_groups = ALLOWED_CLASS_GROUPS.get(site, set())
@@ -157,16 +145,6 @@ def _suggest_canonical_labels(value: str) -> list[str]:
     return list(suggestions)
 
 
-def _normalize_existing_canonical_label(value: str) -> str:
-    normalized = _seed_normalized_value(value)
-    if normalized in CANONICAL_CLASS_SET:
-        return normalized
-    suggestions = _suggest_canonical_labels(normalized)
-    if suggestions:
-        return suggestions[0]
-    return ''
-
-
 def _mapping_row(
     *,
     site: str,
@@ -194,6 +172,55 @@ def _mapping_row(
         'confidence': confidence,
         'context_rule': context_rule,
     }
+
+
+def _normalize_override_row(row: dict[str, str]) -> dict[str, str] | None:
+    status = _normalize_key(row.get('mapping_status', '')) or 'mapped_manual'
+    if status not in MANUAL_MAPPING_STATUSES:
+        return None
+
+    site = row.get('site', '').strip()
+    if site not in TAXONOMY_ENABLED_SITE_SET:
+        return None
+
+    raw_group = _normalize_key(row.get('raw_group', ''))
+    raw_label = _seed_normalized_value(row.get('raw_label', ''))
+    if not raw_group or not raw_label or raw_group in _mechanic_groups_union():
+        return None
+
+    is_candidate = status in {'mapped_manual', 'contextual_manual'}
+    canonical_label = ''
+    canonical_type = ''
+    if is_candidate:
+        canonical_label = _normalize_key(row.get('canonical_label', ''))
+        if canonical_label not in CANONICAL_CLASS_SET:
+            raise ValueError(
+                f'manual mapping points outside canonical whitelist: {site}/{raw_group}/{raw_label} -> {row.get("canonical_label", "")}'
+            )
+        canonical_type = 'class'
+
+    confidence = str(row.get('confidence', '') or '').strip()
+    if confidence:
+        try:
+            confidence = f'{float(confidence):.2f}'
+        except ValueError:
+            confidence = ''
+    if not confidence:
+        confidence = '1.00' if status == 'filtered_noise' else '0.90'
+
+    return _mapping_row(
+        site=site,
+        raw_group=raw_group,
+        raw_label=raw_label,
+        is_candidate=is_candidate,
+        canonical_label=canonical_label,
+        canonical_type=canonical_type,
+        mapping_status=status,
+        mapping_note=row.get('mapping_note', '').strip(),
+        mapped_by=_normalize_key(row.get('mapped_by', '')) or 'manual',
+        confidence=confidence,
+        context_rule=row.get('context_rule', '').strip(),
+    )
 
 
 def seed_mapping_rows(detail_records: list[DetailRecord]) -> list[dict[str, str]]:
@@ -264,153 +291,8 @@ def seed_mapping_rows(detail_records: list[DetailRecord]) -> list[dict[str, str]
     return rows
 
 
-def _normalize_mapping_row(row: dict[str, str]) -> dict[str, str]:
-    if 'raw_group' not in row:
-        raise ValueError('legacy row')
-    mapping_status = _normalize_key(row.get('mapping_status', '')) or 'needs_review'
-    if mapping_status == 'manual':
-        mapping_status = 'mapped_manual'
-    elif mapping_status == 'legacy_import':
-        mapping_status = 'seeded_auto'
-    return _mapping_row(
-        site=row.get('site', '').strip(),
-        raw_group=_normalize_key(row.get('raw_group', '')),
-        raw_label=_seed_normalized_value(row.get('raw_label', '')),
-        is_candidate=_normalize_bool_text(row.get('is_game_class_candidate', 'false')) == 'true',
-        canonical_label=_normalize_existing_canonical_label(row.get('canonical_label', '')) if row.get('canonical_label') else '',
-        canonical_type=_normalize_key(row.get('canonical_type', '')),
-        mapping_status=mapping_status,
-        mapping_note=row.get('mapping_note', '').strip(),
-        mapped_by=_normalize_key(row.get('mapped_by', '')) or 'manual',
-        confidence=_normalize_confidence(row.get('confidence', ''), ''),
-        context_rule=row.get('context_rule', '').strip(),
-    )
-
-
-def _normalized_existing_rows(row: dict[str, str]) -> list[dict[str, str]]:
-    normalized = _normalize_mapping_row(row)
-    if normalized['mapping_status'] == 'not_class':
-        return [
-            _mapping_row(
-                site=normalized['site'],
-                raw_group=normalized['raw_group'],
-                raw_label=normalized['raw_label'],
-                is_candidate=False,
-                mapping_status='not_class',
-                mapping_note=normalized['mapping_note'],
-                mapped_by=normalized['mapped_by'],
-                confidence=normalized['confidence'] or '1.00',
-                context_rule=normalized['context_rule'],
-            )
-        ]
-
-    suggestions: OrderedDict[str, None] = OrderedDict()
-    for source_value in (normalized['canonical_label'], normalized['raw_label']):
-        if not source_value:
-            continue
-        for item in _suggest_canonical_labels(_seed_normalized_value(source_value)):
-            suggestions[item] = None
-
-    if suggestions:
-        mapped_status = normalized['mapping_status']
-        if mapped_status not in {'mapped_manual', 'contextual_manual'}:
-            mapped_status = 'seeded_auto'
-        mapped_by = normalized['mapped_by']
-        if mapped_by == 'legacy_import':
-            mapped_by = 'auto'
-        confidence = normalized['confidence']
-        if mapped_status not in {'mapped_manual', 'contextual_manual'} or not confidence or confidence == '1.00':
-            confidence = '0.90' if mapped_status in {'mapped_manual', 'contextual_manual'} else '0.70'
-        mapping_note = normalized['mapping_note']
-        if mapping_note == 'auto mapping dropped because canonical label is outside whitelist':
-            mapping_note = ''
-        return [
-            _mapping_row(
-                site=normalized['site'],
-                raw_group=normalized['raw_group'],
-                raw_label=normalized['raw_label'],
-                is_candidate=True,
-                canonical_label=item,
-                canonical_type='class',
-                mapping_status=mapped_status,
-                mapping_note=mapping_note,
-                mapped_by=mapped_by,
-                confidence=confidence,
-                context_rule=normalized['context_rule'],
-            )
-            for item in suggestions
-        ]
-
-    if normalized['mapping_status'] in {'mapped_manual', 'contextual_manual'}:
-        note = normalized['mapping_note'] or 'manual mapping moved outside canonical whitelist; review required'
-        return [
-            _mapping_row(
-                site=normalized['site'],
-                raw_group=normalized['raw_group'],
-                raw_label=normalized['raw_label'],
-                is_candidate=True,
-                canonical_type='class',
-                mapping_status='needs_review',
-                mapping_note=note,
-                mapped_by=normalized['mapped_by'],
-                confidence='0.00',
-                context_rule=normalized['context_rule'],
-            )
-        ]
-
-    note = normalized['mapping_note'] or 'auto mapping dropped because canonical label is outside whitelist'
-    return [
-        _mapping_row(
-            site=normalized['site'],
-            raw_group=normalized['raw_group'],
-            raw_label=normalized['raw_label'],
-            is_candidate=False,
-            mapping_status='filtered_noise',
-            mapping_note=note,
-            mapped_by='auto',
-            confidence='1.00',
-            context_rule=normalized['context_rule'],
-        )
-    ]
-
-
-def _migrate_legacy_mapping(existing: list[dict[str, str]], seeded: list[dict[str, str]]) -> list[dict[str, str]]:
-    seeded_groups: defaultdict[tuple[str, str], set[str]] = defaultdict(set)
-    for row in seeded:
-        seeded_groups[(row['site'], row['raw_label'])].add(row['raw_group'])
-    migrated: list[dict[str, str]] = []
-    for row in existing:
-        site = row.get('site', '').strip()
-        raw_label = _seed_normalized_value(row.get('raw_label', ''))
-        canonical_label = _normalize_key(row.get('normalized_class_uk', ''))
-        groups = seeded_groups.get((site, raw_label), {''})
-        for raw_group in sorted(groups):
-            migrated.append(
-                _mapping_row(
-                    site=site,
-                    raw_group=raw_group,
-                    raw_label=raw_label,
-                    is_candidate=bool(canonical_label),
-                    canonical_label=canonical_label,
-                    canonical_type='class' if canonical_label else '',
-                    mapping_status=_normalize_key(row.get('mapping_status', '')) or 'legacy_import',
-                    mapped_by='legacy_import',
-                    confidence='',
-                )
-            )
-    return migrated
-
-
 def merge_mapping(existing: list[dict[str, str]], seeded: list[dict[str, str]]) -> list[dict[str, str]]:
-    normalized_existing: list[dict[str, str]] = []
-    if existing:
-        try:
-            for row in existing:
-                normalized_existing.extend(_normalized_existing_rows(row))
-        except ValueError:
-            normalized_existing = _migrate_legacy_mapping(existing, seeded)
-    mechanic_groups = _mechanic_groups_union()
-    normalized_existing = [row for row in normalized_existing if row['raw_group'] not in mechanic_groups]
+    normalized_existing = [row for row in (_normalize_override_row(item) for item in existing) if row]
     by_prefix_existing: defaultdict[tuple[str, str, str], list[dict[str, str]]] = defaultdict(list)
     by_prefix_seeded: defaultdict[tuple[str, str, str], list[dict[str, str]]] = defaultdict(list)
     for row in normalized_existing:
