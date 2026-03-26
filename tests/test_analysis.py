@@ -9,12 +9,12 @@ from boardgames_stage1.pipeline import _dedupe_rows
 
 def test_analysis_statistics_smoke():
     records = [
-        {'normalized_classes': ['євро', 'для компанії']},
+        {'normalized_classes': ['євро', 'соціальні']},
         {'normalized_classes': ['євро']},
-        {'normalized_classes': ['кооперативна']},
+        {'normalized_classes': ['кооперативні']},
     ]
     frequency_rows, co_rows, npmi_rows = compute_statistics(records)
-    assert frequency_rows[0]['normalized_class_uk'] in {'для компанії', 'євро', 'кооперативна'}
+    assert frequency_rows[0]['normalized_class_uk'] in {'соціальні', 'євро', 'кооперативні'}
     assert co_rows[0][0] == 'normalized_class_uk'
     assert npmi_rows[0][0] == 'normalized_class_uk'
     assert len(co_rows) == len(npmi_rows)

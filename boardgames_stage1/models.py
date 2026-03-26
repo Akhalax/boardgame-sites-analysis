@@ -34,6 +34,8 @@ class DetailRecord:
     description_raw: str
     labels_raw: list[RawLabel] = field(default_factory=list)
     labels_class_candidates: list[str] = field(default_factory=list)
+    normalized_classes: list[str] = field(default_factory=list)
+    normalized_mechanics: list[str] = field(default_factory=list)
     exclusion_flag: bool = False
     exclusion_reason: str = ''
     metadata: dict[str, Any] = field(default_factory=dict)
@@ -51,6 +53,7 @@ class CanonicalRecord:
     normalized_classes: list[str]
     description_raw: str
     source_records: list[dict[str, str]]
+    normalized_mechanics: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

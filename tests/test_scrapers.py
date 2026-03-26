@@ -41,3 +41,4 @@ def test_gameland_listing_and_detail_parsing():
     detail = scraper.fetch_detail(ListingRecord('gameland', 'Бомбастери', 'https://gameland.com.ua/bomb-busters/', 'fixture'))
     assert 'знешкодження бомб' in detail.description_raw
     assert any(label.group == 'Розділ' and label.value == 'Тематичні' for label in detail.labels_raw)
+    assert any(label.group == 'Механіка гри' and label.value == 'Дедукція' for label in detail.labels_raw)

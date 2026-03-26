@@ -15,6 +15,7 @@ from .config import (
     DEFAULT_FREQUENCY_PNG,
     DEFAULT_LISTINGS_PATH,
     DEFAULT_MAPPING_PATH,
+    DEFAULT_MECHANICS_MAPPING_PATH,
     DEFAULT_NPMI_PATH,
     DEFAULT_NPMI_PNG,
     DEFAULT_TAXONOMY_PATH,
@@ -23,7 +24,17 @@ from .config import (
 from .http import FetchError
 from .io_utils import append_jsonl, read_jsonl, reset_jsonl, write_csv, write_jsonl
 from .scrapers import SCRAPER_REGISTRY
-from .taxonomy import apply_mapping, extract_candidates, merge_mapping, seed_mapping_rows, write_mapping
+from .taxonomy import (
+    MAPPING_FIELDS,
+    apply_mapping,
+    extract_candidates,
+    merge_mapping,
+    merge_mechanic_mapping,
+    seed_mapping_rows,
+    seed_mechanic_rows,
+    write_mapping,
+    write_mechanic_mapping,
+)
 
 LOGGER = logging.getLogger(__name__)
 BATCH_SIZE = 10
@@ -106,7 +117,13 @@ def crawl_details(site: str = 'all', listings_path: Path = DEFAULT_LISTINGS_PATH
     return _finalize_jsonl(output_path, lambda row: (row['site'], row['game_name']), lambda row: (row['site'], row['game_url']))
 
 
-def build_taxonomy(details_path: Path = DEFAULT_DETAILS_PATH, mapping_path: Path = DEFAULT_MAPPING_PATH, taxonomy_path: Path = DEFAULT_TAXONOMY_PATH, unmapped_path: Path = DEFAULT_UNMAPPED_PATH) -> list[dict]:
+def build_taxonomy(
+    details_path: Path = DEFAULT_DETAILS_PATH,
+    mapping_path: Path = DEFAULT_MAPPING_PATH,
+    taxonomy_path: Path = DEFAULT_TAXONOMY_PATH,
+    unmapped_path: Path = DEFAULT_UNMAPPED_PATH,
+    mechanics_mapping_path: Path = DEFAULT_MECHANICS_MAPPING_PATH,
+) -> list[dict]:
     from .models import DetailRecord, RawLabel
     detail_rows = []
     for row in read_jsonl(details_path):
@@ -117,6 +134,8 @@ def build_taxonomy(details_path: Path = DEFAULT_DETAILS_PATH, mapping_path: Path
             description_raw=row.get('description_raw', ''),
             labels_raw=[RawLabel(**label) for label in row.get('labels_raw', [])],
             labels_class_candidates=[],
+            normalized_classes=[],
+            normalized_mechanics=[],
             exclusion_flag=row.get('exclusion_flag', False),
             exclusion_reason=row.get('exclusion_reason', ''),
             metadata=row.get('metadata', {}),
@@ -131,9 +150,19 @@ def build_taxonomy(details_path: Path = DEFAULT_DETAILS_PATH, mapping_path: Path
             existing = list(csv.DictReader(handle))
     merged = merge_mapping(existing, seeded)
     write_mapping(mapping_path, merged)
-    enriched, unmapped = apply_mapping(detail_rows, merged)
-    write_csv(taxonomy_path, merged, ['site', 'raw_label', 'normalized_class_uk', 'mapping_status'])
-    write_csv(unmapped_path, unmapped, ['site', 'raw_label'])
+
+    seeded_mechanics = seed_mechanic_rows(detail_rows)
+    existing_mechanics = []
+    if mechanics_mapping_path.exists():
+        import csv
+        with mechanics_mapping_path.open('r', encoding='utf-8', newline='') as handle:
+            existing_mechanics = list(csv.DictReader(handle))
+    merged_mechanics = merge_mechanic_mapping(existing_mechanics, seeded_mechanics)
+    write_mechanic_mapping(mechanics_mapping_path, merged_mechanics)
+
+    enriched, unmapped = apply_mapping(detail_rows, merged, merged_mechanics)
+    write_csv(taxonomy_path, merged, MAPPING_FIELDS)
+    write_csv(unmapped_path, unmapped, ['site', 'raw_group', 'raw_label'])
     write_jsonl(details_path, enriched)
     return enriched
 

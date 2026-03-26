@@ -8,10 +8,11 @@ Python CLI pipeline for Stage 1 of collecting, normalizing, deduplicating, and a
 
 ## Quick start
 
-Install the project in editable mode:
+Create a local virtual environment without relying on `py.exe`:
 
 ```powershell
-py -3 -m pip install -e .[dev]
+& 'C:\...\Python\Python313\python.exe' -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .[dev]
 ```
 
 Run the full Stage 1 pipeline:
@@ -20,7 +21,7 @@ Run the full Stage 1 pipeline:
 $env:PYTHONIOENCODING='utf-8'
 [Console]::InputEncoding = [System.Text.Encoding]::UTF8
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
-py -3 -m boardgames_stage1.cli --log-level INFO run-stage1
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli --log-level INFO run-stage1
 ```
 
 Outputs are written under `data/`.
@@ -35,7 +36,7 @@ Full pipeline:
 $env:PYTHONIOENCODING='utf-8'
 [Console]::InputEncoding = [System.Text.Encoding]::UTF8
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
-py -3 -m boardgames_stage1.cli --log-level INFO run-stage1
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli --log-level INFO run-stage1
 ```
 
 Run a single command, for example `crawl-details` for one site:
@@ -44,14 +45,14 @@ Run a single command, for example `crawl-details` for one site:
 $env:PYTHONIOENCODING='utf-8'
 [Console]::InputEncoding = [System.Text.Encoding]::UTF8
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
-py -3 -m boardgames_stage1.cli --log-level INFO crawl-details --site gameland
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli --log-level INFO crawl-details --site gameland
 ```
 
 Run tests:
 
 ```powershell
 $env:PYTHONIOENCODING='utf-8'
-py -3 -m pytest -q
+.\.venv\Scripts\python.exe -m pytest -q
 ```
 
 ## CLI commands
@@ -68,11 +69,11 @@ Available commands:
 Examples:
 
 ```powershell
-py -3 -m boardgames_stage1.cli crawl-listings --site planeta
-py -3 -m boardgames_stage1.cli crawl-details --site desktopgames
-py -3 -m boardgames_stage1.cli build-taxonomy
-py -3 -m boardgames_stage1.cli build-canonical
-py -3 -m boardgames_stage1.cli analyze-classes
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli crawl-listings --site planeta
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli crawl-details --site desktopgames
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli build-taxonomy
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli build-canonical
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli analyze-classes
 ```
 
 ## Common workflows
@@ -88,40 +89,76 @@ $env:PYTHONIOENCODING='utf-8'
 Crawl listings for one site:
 
 ```powershell
-py -3 -m boardgames_stage1.cli --log-level INFO crawl-listings --site planeta
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli --log-level INFO crawl-listings --site planeta
 ```
 
 Crawl details for one site:
 
 ```powershell
-py -3 -m boardgames_stage1.cli --log-level INFO crawl-details --site gameland
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli --log-level INFO crawl-details --site gameland
 ```
 
 Rebuild taxonomy from the current `details.jsonl`:
 
 ```powershell
-py -3 -m boardgames_stage1.cli build-taxonomy
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli build-taxonomy
 ```
 
 Rebuild canonical records and analysis after taxonomy changes:
 
 ```powershell
-py -3 -m boardgames_stage1.cli build-canonical
-py -3 -m boardgames_stage1.cli analyze-classes
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli build-canonical
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli analyze-classes
 ```
 
 Run the full Stage 1 pipeline from scratch:
 
 ```powershell
-py -3 -m boardgames_stage1.cli --log-level INFO run-stage1
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli --log-level INFO run-stage1
 ```
 
 Run only the post-crawl rebuild path when raw details are already available:
 
 ```powershell
-py -3 -m boardgames_stage1.cli build-taxonomy
-py -3 -m boardgames_stage1.cli build-canonical
-py -3 -m boardgames_stage1.cli analyze-classes
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli build-taxonomy
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli build-canonical
+.\.venv\Scripts\python.exe -m boardgames_stage1.cli analyze-classes
+```
+
+If your environment blocks `%TEMP%` writes, point temporary files into the workspace before running packaging or tests:
+
+```powershell
+New-Item -ItemType Directory -Force .tmp | Out-Null
+$env:TMP = (Resolve-Path .tmp)
+$env:TEMP = (Resolve-Path .tmp)
+```
+
+## Editing Mapping
+
+`config/class_mapping.csv` is a persistent mapping file. `build-taxonomy` reuses existing rows, appends new raw labels, and writes the merged result back to the same file.
+
+`canonical_label` is now whitelist-based. Only the compact unified classes below are allowed:
+
+- `абстрактні`, `асоціативні`, `амерітреш`, `варгейми`, `вікторини`, `дедуктивні`, `дитячі`, `дуельні`, `економічні`, `євро`, `карткові`, `кооперативні`, `логічні`, `пригодницькі`, `рольові`, `сімейні`, `соціальні`, `стратегічні`, `творчі`, `швидкість і реакція`, `ігри на пам'ять`
+- `військова тематика`, `детективна тематика`, `доісторична тематика`, `жахи`, `історична тематика`, `космос`, `постапокаліпсис`, `середньовіччя`, `фантастика`, `фентезі`, `цивілізації`, `тварини та природа`
+
+Practical cheat sheet for manual edits:
+
+- Treat `site + raw_group + raw_label` as the identity of the raw label. Do not change these columns unless you are fixing a real parsing mistake.
+- For a normal manual mapping, set `canonical_label` to one of the whitelist values above, keep `canonical_type=class`, set `mapping_status=mapped_manual`, and set `mapped_by=manual`.
+- If the raw label should not participate in the unified taxonomy, set `is_game_class_candidate=false`, leave `canonical_label` and `canonical_type` empty, and use `mapping_status=filtered_noise` or `mapping_status=not_class`.
+- If one raw label should map to several unified classes, keep the same `site + raw_group + raw_label` and add multiple rows with different `canonical_label` values.
+- If a manual `canonical_label` is outside the whitelist, the next `build-taxonomy` run will downgrade it to `needs_review` or drop it as `filtered_noise`.
+- Use `mapping_note` to explain non-obvious decisions, especially when a narrow raw tag is being raised to a broader canonical class.
+- Use `confidence` only as a debugging hint. Higher values mean the mapping is more direct or more certain; it is not a statistical score.
+- After manual edits, rerun `build-taxonomy` and check `data/processed/taxonomy_unmapped.csv` plus the updated `data/raw/details.jsonl`.
+
+Examples:
+
+```csv
+desktopgames,карткові ігри,пасьянс,true,карткові,class,mapped_manual,solitaire-style raw tag raised to broader card-game class,manual,0.85,
+desktopgames,карткові ігри,пасьянс,true,логічні,class,mapped_manual,solitaire-style raw tag also treated as puzzle-like class,manual,0.70,
+desktopgames,карткові ігри,швидкі та невибагливі,false,,,filtered_noise,complexity or use-case tag not suitable for unified genre-theme taxonomy,manual,1.00,
 ```
 
 ## Project structure
@@ -133,19 +170,19 @@ The program is organized as a file-based ETL pipeline with separate layers for s
 - `boardgames_stage1/scrapers/` contains one adapter per site (`planeta`, `desktopgames`, `gameland`) behind a shared interface, so site-specific HTML parsing is isolated.
 - `boardgames_stage1/http.py` provides shared HTTP clients, including the special cookie-based challenge handling needed for `gameland.com.ua`.
 - `boardgames_stage1/models.py` defines the core data contracts: listing records, detail records, raw labels, and canonical records.
-- `boardgames_stage1/taxonomy.py` converts raw site labels into class candidates, seeds the mapping table, and applies normalized classes.
+- `boardgames_stage1/taxonomy.py` converts raw site labels into class candidates, seeds the richer mapping table, extracts `gameland` mechanics, and applies normalized classes/mechanics.
 - `boardgames_stage1/config.py` contains editable taxonomy rules, allowed label groups, blacklists, direct translations, and semantic normalization aliases/substrings.
 - `boardgames_stage1/canonical.py` deduplicates the same game across multiple sites by normalizing titles and applying optional alias overrides.
 - `boardgames_stage1/analysis.py` computes frequency tables, co-occurrence matrices, NPMI matrices, and chart outputs from the canonical dataset.
 - `boardgames_stage1/io_utils.py` contains the JSONL and CSV helpers used as the storage layer for the pipeline, including conditional backups before real overwrites.
-- `config/` stores human-editable mapping files such as `class_mapping.csv` and `canonical_aliases.csv`.
+- `config/` stores human-editable mapping files such as `class_mapping.csv`, `gameland_mechanics_mapping.csv`, and `canonical_aliases.csv`.
 - `tests/` contains regression tests and HTML fixtures captured from the target sites, so parser behavior can be verified without depending on live pages.
 
 ## Data flow
 
 1. `crawl-listings` writes raw catalog entries to `data/raw/listings.jsonl`.
 2. `crawl-details` reads those entries, fetches product pages, and writes enriched records to `data/raw/details.jsonl`.
-3. `build-taxonomy` recomputes class candidates from `labels_raw`, updates the mapping CSV, and appends `normalized_classes` to the detail records.
+3. `build-taxonomy` recomputes class candidates from `labels_raw`, updates the class mapping CSV, rebuilds `config/gameland_mechanics_mapping.csv`, and appends `normalized_classes` plus `normalized_mechanics` to the detail records.
 4. `build-canonical` groups duplicate games from different sites into a canonical game-level dataset.
 5. `analyze-classes` generates the final CSV and PNG artifacts under `data/analysis/`.
 

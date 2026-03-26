@@ -46,6 +46,7 @@ def build_canonical(records: list[dict], aliases: dict[str, str]) -> list[Canoni
     for key, items in sorted(grouped.items()):
         canonical_name = max((item['game_name'] for item in items), key=len)
         classes = sorted({label for item in items for label in item.get('normalized_classes', [])})
+        mechanics = sorted({label for item in items for label in item.get('normalized_mechanics', [])})
         description = max((item.get('description_raw', '') for item in items), key=len, default='')
         source_records = [
             {'site': item['site'], 'game_name': item['game_name'], 'game_url': item['game_url']}
@@ -59,6 +60,7 @@ def build_canonical(records: list[dict], aliases: dict[str, str]) -> list[Canoni
                 normalized_classes=classes,
                 description_raw=description,
                 source_records=source_records,
+                normalized_mechanics=mechanics,
             )
         )
     return canonical_records
