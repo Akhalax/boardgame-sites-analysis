@@ -26,3 +26,4 @@ include = ["boardgames_stage1*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = ["-p", "no:cacheprovider", "--basetemp=.tmp/pytest-cache/temp"]
