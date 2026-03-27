@@ -5,8 +5,11 @@ import math
 from collections import Counter
 from pathlib import Path
 
-import matplotlib.pyplot as plt
+import matplotlib
 import numpy as np
+
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
 
 from .io_utils import ensure_parent
 
